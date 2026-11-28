@@ -129,6 +129,37 @@
     );
   }
 
+  // New developments routinely list many near-identical units (same
+  // floor plan, price and building) as separate real listings, each with
+  // its own source URL - confirmed on a real case (10 distinct ERA
+  // listing_urls for "Apartamento T2 / Vila Nova de Gaia, Vilar de
+  // Andorinho", all 277 500€/66m²). Each one is a genuine, independent
+  // listing (not a scraper bug), but showing all 10 back-to-back in the
+  // grid reads as a glitch - so the grid shows one representative card
+  // with a "+N iguais" badge instead of hiding or merging the data.
+  function dedupeKey(item) {
+    return [item.source.name, item.type, item.price, item.location, item.bedrooms, item.area_m2, item.title].join("|");
+  }
+
+  function groupSimilarListings(list) {
+    const groups = new Map();
+    for (const item of list) {
+      const key = dedupeKey(item);
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(item);
+    }
+    const seen = new Set();
+    const result = [];
+    for (const item of list) {
+      const key = dedupeKey(item);
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const group = groups.get(key);
+      result.push(group.length > 1 ? { ...item, similarCount: group.length } : item);
+    }
+    return result;
+  }
+
   function sortListings(list) {
     const sorted = list.slice();
     if (state.sort === "preco-asc") {
@@ -169,7 +200,9 @@
           <div class="card-price">${currency(item.price, item.currency)}${
       isRent ? '<span class="per-month"> /mês</span>' : ""
     }</div>
-          <h3 class="card-title">${escapeHtml(item.title)}</h3>
+          <h3 class="card-title">${escapeHtml(item.title)}${
+      item.similarCount ? `<span class="card-similar-badge"> +${item.similarCount - 1} iguais</span>` : ""
+    }</h3>
           <div class="card-location">${escapeHtml(item.location)}</div>
           <div class="card-specs">${specs.join(" · ")}</div>
         </div>
@@ -183,7 +216,7 @@
   }
 
   function render() {
-    const filtered = sortListings(state.listings.filter(matchesFilters));
+    const filtered = sortListings(groupSimilarListings(state.listings.filter(matchesFilters)));
     const visible = filtered.slice(0, state.visibleCount);
 
     el.grid.innerHTML = "";

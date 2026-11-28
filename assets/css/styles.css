@@ -581,6 +581,12 @@ h1, h2, h3 {
   margin: 0;
 }
 
+.card-similar-badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-dark);
+}
+
 .card-location {
   font-size: 0.85rem;
   color: var(--text-muted);
