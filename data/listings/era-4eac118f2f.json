@@ -8,7 +8,7 @@
   "bedrooms": 2,
   "bathrooms": 1,
   "area_m2": 32,
-  "image": "https://mediaredir2.era.pt/i/moradia-em-banda-t2-setubal-bonfim_13_1_1597611_19429389_2_1_ip1%2bLf0ov5a62emfhhGWkkWSDv9xBgscYx4qaYqE2MPEB8h4ZPpqcw%3d%3d_.jpg",
+  "image": "https://mediaredir2.era.pt/i/moradia-em-banda-t2-setubal-bonfim_14_1_1597611_19429389_2_1_ip1%2bLf0ov5a62emfhhGWkkWSDv9xBgscYx4qaYqE2MPEB8h4ZPpqcw%3d%3d_.jpg",
   "description": null,
   "geo": {
     "lat": 38.5256488,
@@ -19,16 +19,21 @@
     "url": "https://www.era.pt"
   },
   "listing_url": "https://www.era.pt/imovel/moradia-em-banda-t2-setubal-bonfim-429260045",
-  "published_at": "2026-11-26",
+  "published_at": "2026-11-28",
   "last_seen_at": "2026-11-28",
   "images": [
-    "https://mediaredir2.era.pt/i/moradia-em-banda-t2-setubal-bonfim_13_1_1597611_19429389_2_1_ip1%2bLf0ov5a62emfhhGWkkWSDv9xBgscYx4qaYqE2MPEB8h4ZPpqcw%3d%3d_.jpg"
+    "https://mediaredir2.era.pt/i/moradia-em-banda-t2-setubal-bonfim_14_1_1597611_19429389_2_1_ip1%2bLf0ov5a62emfhhGWkkWSDv9xBgscYx4qaYqE2MPEB8h4ZPpqcw%3d%3d_.jpg"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Estado: Usado",
+      "Área Bruta: 32"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 32,
-  "area_bruta_m2": null,
+  "area_bruta_m2": 32,
   "ano_construcao": null,
   "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "detail_fetched_at": "2026-11-28"
 }
