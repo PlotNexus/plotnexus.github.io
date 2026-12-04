@@ -9,7 +9,7 @@
   "bathrooms": 2,
   "area_m2": 129,
   "image": "https://images.century21.pt/6ebe3e81-6f9e-41fc-8fd1-9cf192c739bc/Cozinha(2).png",
-  "description": null,
+  "description": "$1f",
   "geo": {
     "lat": 38.7909982,
     "lng": -9.1934096
@@ -22,13 +22,40 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-04",
   "images": [
-    "https://images.century21.pt/6ebe3e81-6f9e-41fc-8fd1-9cf192c739bc/Cozinha(2).png"
+    "https://images.century21.pt/6ebe3e81-6f9e-41fc-8fd1-9cf192c739bc/Cozinha(2).png",
+    "https://images.century21.pt/13fc65cb-afab-4116-9a5e-bf9ac9f839da/Cozinha.png",
+    "https://images.century21.pt/bf923886-dcd7-4e15-a842-1c097bb610ad/Sala.png",
+    "https://images.century21.pt/cc9b88ca-7495-43e3-aed3-8fa155279c1e/Sala(2).png",
+    "https://images.century21.pt/e40b02c3-f575-47dc-97b5-1d8e70f89996/Suite(2).png",
+    "https://images.century21.pt/a1102d3e-8ca1-4ab1-ad67-5506654955db/Quarto3(2).png",
+    "https://images.century21.pt/a1832618-d062-491e-aac4-930c8ca6a518/Quarto2(4).png",
+    "https://images.century21.pt/e794ff70-077b-4961-ab12-ba12c5a6336b/Suite2.png",
+    "https://images.century21.pt/11ad2c32-d318-4999-b446-02bb4eb8f02a/Suite.png",
+    "https://images.century21.pt/7bded606-1f5b-47ac-b309-816e2eb78a0f/Quarto3.png",
+    "https://images.century21.pt/7edabf6a-9e1d-4350-9ff1-eea8a1e74805/Quarto2(3).png",
+    "https://images.century21.pt/41dae782-2b9f-404d-aeca-3a3d0c31c79f/Hall.png",
+    "https://images.century21.pt/ab74d4ae-110a-41ca-8ad9-1c8b66759d1f/Hall(2).png",
+    "https://images.century21.pt/4c4e0f44-1713-4afa-a73f-afd0164b3c93/Casadebanho.png",
+    "https://images.century21.pt/c212a317-e0f9-4c29-98ea-87ac879d110e/WCsuiteB.png",
+    "https://images.century21.pt/458b3847-4781-4f46-984e-49ff23035c5e/WCsuite.png",
+    "https://images.century21.pt/1fd245f1-bdcc-4091-b8f9-d7cf9b5c14ff/Arrecadao.png",
+    "https://images.century21.pt/f690c434-ef11-47d6-82fb-d08b410eec94/Vista.png",
+    "https://images.century21.pt/acb6a545-17be-4a00-99f1-7897453f4a95/Portadagaragem.png",
+    "https://images.century21.pt/a423f223-5c98-4ce3-a95e-e3865f86cfe6/2Lugaresdegaragem.png"
   ],
-  "features": null,
+  "features": {
+    "Características": [
+      "Ar condicionado",
+      "Fogão elétrico",
+      "Frigorífico",
+      "Fogão de indução",
+      "Forno"
+    ]
+  },
   "estado": null,
   "area_util_m2": 129,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 130,
+  "ano_construcao": 2010,
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-04"
 }

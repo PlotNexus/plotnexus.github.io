@@ -6,26 +6,30 @@
   "currency": "EUR",
   "location": "Pedroso, Vila Nova de Gaia, Porto",
   "bedrooms": 3,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 90,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IncycDBrZzkyNjI4aDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cRGnJ5TGB-60ON0uh11H_L7mNDLfXBNIWmzxE3cpL9I/image",
-  "description": null,
-  "geo": null,
+  "description": "Aluga-se rés do chão de andar moradia T3.\n\nGaragem privativa, ar condicionado, água do poço, janelas duplas com isolamento térmico e acústico em oscilobatente, chão em pavimento flutuante, cozinha em granito, 2 wc's, video-porteiro.\n\nÉ necessário o pagamento de dois meses de caução à entrada.",
+  "geo": {
+    "lat": 41.05252,
+    "lng": -8.55735
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/aluga-se-r-c-andar-moradia-t3-pedroso-ID1jiBw",
-  "published_at": "2026-12-01",
+  "published_at": "2026-11-30",
   "last_seen_at": "2026-12-04",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IncycDBrZzkyNjI4aDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cRGnJ5TGB-60ON0uh11H_L7mNDLfXBNIWmzxE3cpL9I/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IncycDBrZzkyNjI4aDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cRGnJ5TGB-60ON0uh11H_L7mNDLfXBNIWmzxE3cpL9I/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ3cHJyMHVqdGtmOTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.JOfSX7TOr6jIsxZ_tIEdDLRwH4pQSQpe1yg9AqULshg/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 90,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-04"
 }

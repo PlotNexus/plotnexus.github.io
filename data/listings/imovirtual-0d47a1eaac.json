@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Fernão Ferro, Seixal, Setúbal",
   "bedrooms": 2,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 15,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjIzbmlqbW4wcmhrNzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dBHCNIER5-yCkjCmVEV7jq6rV0ogiTU3JFOzmRxSyLM/image",
-  "description": null,
-  "geo": null,
+  "description": "Moradia espaçosa e totalmente mobilada, situada em Fernão Ferro, disponível exclusivamente para alojamento temporário.\n\nA moradia dispõe de:\n\n- Dois quartos mobilados;\n\n- Sala espaçosa;\n\n- Cozinha equipada;\n\n- Jardim privativo;\n\n- Estacionamento privado;\n\n- Entrada independente.\n\nIdeal para profissionais deslocados ou casais que necessitem de alojamento temporário por motivos profissionais, obras na habitação própria ou outras circunstâncias transitórias.\n\nProcuro uma pessoa ou casal responsável, tranquilo e cuidadoso.\n\nCondições de pagamento a acordar.\n\nAos interessados, agradeço uma breve apresentação, indicação da situação profissional e motivo da procura de alojamento temporário.\n\nMais informações e fotografias por mensagem privada.",
+  "geo": {
+    "lat": 38.57341,
+    "lng": -9.08904
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,15 @@
   "published_at": "2026-11-30",
   "last_seen_at": "2026-12-04",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjIzbmlqbW4wcmhrNzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dBHCNIER5-yCkjCmVEV7jq6rV0ogiTU3JFOzmRxSyLM/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjIzbmlqbW4wcmhrNzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dBHCNIER5-yCkjCmVEV7jq6rV0ogiTU3JFOzmRxSyLM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjlibjFrYmppc2g5aTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.IWl-LngQXfGi1yIFA-NmKFdnZef13BBhJ37fgxW7rXg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJmdGhkanVydWRxYjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qDDbYHM4TnouDNseKul-9zvKH0iDQJY-pT8gx0SC5m4/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 15,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "APLUS",
+  "detail_fetched_at": "2026-12-04"
 }

@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Babe, Bragança",
   "bedrooms": 2,
-  "bathrooms": null,
+  "bathrooms": 3,
   "area_m2": 90,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQwY3V6Mnh5a21pdTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.RDtn3C8V6lbs9Uxxh4d1b364ezBhijE6Umi41yU_Cdw/image",
-  "description": null,
-  "geo": null,
+  "description": "Moradia T2 de dois pisos, nova, pronto a habitar. \n\nFica localizada a cerca de 12 Km do centro de Bragança.\n\nImóvel com boas áreas, inserido em zona rural tranquila, com acesso a espaço exterior.\n\nCaracterísticas do imóvel:\n\n→ Tipologia T2\n\n→ Sala com sofá cama de casal\n\n→ Cozinha nova equipada\n\n→ Duas suites com casa de banho completas\n\n→ Casa de banho de serviço de apoio à zona social\n\n→ Ar condicionado em todas as divisões\n\n→ Duas entradas independentes: pela porta principal e quartos\n\n→ Garagem para estacionamento de duas viaturas\n\n→ Decoração tipo rústica, moderna e requintada.\n\nExterior:\n\nPossibilidade de usufruir do quintal anexo com árvores de fruto.\n\nCondições de arrendamento:\n\n- Valor mensal: 550€\n\n- 2 rendas + 1 caução\n\n- Apresentação de IRS, contratos de trabalho e outros documentos\n\nAs condições de arrendamento dependerão do perfil do inquilino, das garantias oferecidas e do contrato proposto.\n\nPoderá ser exigida, pelo proprietário do apartamento, a apresentação de documentação para atestar da capacidade financeira do futuro inquilino e fiador.\n\nPara mais informações ou agendamento de visita, por favor entre em contacto.\n\nA DOMUS INVICTA é uma agência de mediação e consultoria imobiliária com escritório na zona da Boavista, no Porto, focada na prossecução dos objetivos dos nossos clientes.\n\nAtuamos essencialmente no segmento residencial, angariando, promovendo e comercializando imóveis de construção nova, imóveis usados, imóveis para reabilitação e terrenos para construção.\n\nMEDIAÇÃO IMOBILIÁRIA\n\nFocados no perfil, expectativas e objetivos dos clientes, mediamos processos de compra e venda, arrendamentos e gestão de imóveis. Utilizamos as mais modernas e eficientes ferramentas para promoção e venda de imóveis.\n\nPrestamos o serviço de procurement imobiliário a clientes compradores.\n\nCONSULTORIA JURÍDICA\n\nRecorremos a conceituadas firmas de advogados que nos assessoram na nossa atividade e nos processos de compra e venda.\n\nSOLUÇÕES DE FINANCIAMENTO\n\nCom recurso a parceiros experientes, proporcionamos aos nossos clientes as melhores soluções de financiamento, promovendo e agilizando os processos de crédito com vista à rápida concretização dos negócios.\n\nGESTÃO PROCESSUAL\n\nPara que o processo de aquisição de um imóvel se desenvolva de forma ágil e transparente, encarregamo-nos da obtenção de toda a documentação necessária e acompanhamos o processo até à outorga da escritura de compra e venda.\n\nARQUITETURA E OBRAS\n\nCom vista à concretização dos projetos dos clientes, trabalhamos com parceiros que prestam o aconselhamento necessário, apresentam as soluções mais viáveis, constroem, supervisionam e fiscalizam obras.\n\nAVALIAÇÃO DE IMÓVEIS\n\nContamos com a colaboração de peritos certificados para a determinação do valor de mercado de um imóvel, traduzindo o seu valor na conjuntura atual, tendo em consideração, entre outros aspectos, as dinâmicas das variáveis da oferta e da procura que caracterizam o mercado imobiliário, no momento da avaliação.\n\nO seu imóvel, o nosso compromisso!",
+  "geo": {
+    "lat": 41.82339,
+    "lng": -6.6324
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,38 @@
   "published_at": "2026-11-27",
   "last_seen_at": "2026-12-04",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQwY3V6Mnh5a21pdTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.RDtn3C8V6lbs9Uxxh4d1b364ezBhijE6Umi41yU_Cdw/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQwY3V6Mnh5a21pdTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.RDtn3C8V6lbs9Uxxh4d1b364ezBhijE6Umi41yU_Cdw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InM1eW5oeTliMGh0bzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.oCZLCUYf0ujX07XWMKK01eR-90XViZIQK74Rb4anA0Q/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxycmEydTE2dGQ0NS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.a4UQ4AdgpqAhrZNzRL1ElDWfILDejAsBPY4qjKK0kpc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im83cG90MW9tNjkxOTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.neLTCaJ7uUdiAw5Mf4s2pyioF7Nkx7GTP9dYz1d7KpI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFpMWw1d3A4aTNqMDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.mmFC_tL8q-om3X3t3EFifDZG6etjDysXe6yKWM1YROw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjF6a29obWllMDQxOS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.BflhixK9Tp_B10tK9aUvJC-L8HYZcr-lpN84ww7BDqI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imw1ZHg5OTB1dmpsNjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.GjwXsb_tz9P4eA0diFJqf97UZri1fAYkuTRc_yw--zQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhwcXAxYnRqcWhpZi1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.avivZFVxMgSKrNC0ES7mjQVr8UtVwBHXT0j2xpVClUQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF6emxldnN4cDQ0cTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.TlZUhCLw-zld6QFkBOlsqkJx-tBh90oGbD1VxOnv2b4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InA0amI5c25lNTh3Zi1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Q_OnaHvh8eq9D9lODl_uhloxUVfCWgv9qeFYRSta-T8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1wam1tdndydDZydDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.kHwm86FOxU6UHgItbUWqj6ZWTVMhOU0-3eNhEXy4tME/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImloYjUzNnFoa2ZrcDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Pt_R9X3-7lMOIUtoze2Xu2Z7eWZdwQBQKszLWb0zpDc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjV0bncwMWpiYmUwbjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6k5v98b1-cCso3bjqI7c_YOysxFnyRY18Y1uzGIMrwI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZnZTAwMWFjcGE3eC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.SS1DvZ0Evrf65s7TdTUCVVmYt3ZQQil4FFuPIwzAD_Q/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imo3YXk3a3BtdmZjeTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.VCy19OrWk8qhS5nqECNhlqOxgscxXGXP27mKxWPYZhw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InB1emRkcmhsZ2prNTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.DiLmtGckxWp1ncFV3wJnxx9miGJAiBzfCKt4gNuR-70/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijk1ZDlvZHprejFlMTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ch9Lyw2Q6JG3UpqsTomuR5-LT5bvRudiNpU0JZmvxkE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InV2bmV0OXoydzI5MTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aHvWauU7izrq_wWmFZG785r81rjdTnlpmrOCAhKHKOI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijg0NDNncGhpZ2htNjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9aVr0ruvaGGeXNpIRXL8F3J1DmfTPwhjIzIIxjoRMHk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNhdWF2eWVjdnoxczEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.sCQsj3EpqiAqE2Ndr5LB6eOWHIxh2_vt8stEw7g4jwA/image"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Equipamentos": [
+      "Ar condicionado",
+      "Mobilado",
+      "Garagem"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 90,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 2024,
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-04"
 }
