@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Ourique, Beja",
   "bedrooms": 1,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 50,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imc5azUwejZvcjZ2dC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.cFTpoNgnJquevvnHKIBRlTzIA408UZqmAdEvzZf17OA/image",
-  "description": null,
-  "geo": null,
+  "description": "T-1 completamente renovado, cozinha equipada, wc , 1 quarto com varanda. No centro de Ourique",
+  "geo": {
+    "lat": 37.64965,
+    "lng": -8.22111
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -21,11 +24,11 @@
   "images": [
     "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imc5azUwejZvcjZ2dC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.cFTpoNgnJquevvnHKIBRlTzIA408UZqmAdEvzZf17OA/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 50,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "E",
+  "detail_fetched_at": "2026-12-04"
 }
