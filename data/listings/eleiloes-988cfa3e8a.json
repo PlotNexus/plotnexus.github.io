@@ -5,21 +5,30 @@
   "price": 35000,
   "currency": "EUR",
   "location": "Sabrosa, Vila Real",
-  "bedrooms": null,
+  "bedrooms": 2,
   "bathrooms": null,
-  "area_m2": null,
-  "image": "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154827_800sm.jpg",
+  "area_m2": 80,
+  "image": "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154827_800.jpg",
   "images": [
-    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154827_800sm.jpg"
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154827_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154839_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154852_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154855_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154859_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154902_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_90544/18102022154904_800.jpg"
   ],
-  "description": null,
+  "description": "Prédio urbano situado em Meio de Rua, Paredes, destinado à habitação, composto por casa de rés-do-chão e 1.º andar, confrontando do norte com caminho, sul Lina Maria Pereira Corria Silva e poente com José Monteiro, descrito na Conservatória de Registo Predial de Sabrosa sob o n.º 2687 da freguesia de S. Lourenço de Ribapinhão, e inscrito na matriz predial sob o artigo 247 da freguesia de S. Lourenço de Ribapinhão.\n\nO imóvel é a habitação do executado/fiel depositário. O imóvel encontra-se em más condições, não tendo sido permitida a recolha de imagens. Atento o regime previsto nos artigos 756.º, 757.º e 761.º do Código de Processo Civil, quanto ao fiel depositário e ao cumprimento dos seus deveres, designadamente o da apresentação do bem - \"ex.vi\" - artigo 771.º CPC",
   "features": null,
   "estado": null,
-  "area_util_m2": null,
-  "area_bruta_m2": null,
+  "area_util_m2": 80,
+  "area_bruta_m2": 80,
   "ano_construcao": null,
   "certificacao_energetica": null,
-  "geo": null,
+  "geo": {
+    "lat": 41.32608383,
+    "lng": -7.60487341
+  },
   "source": {
     "name": "e-Leilões",
     "url": "https://www.e-leiloes.pt"
@@ -31,8 +40,10 @@
     "valor_minimo": 29750,
     "licitacao_atual": 0,
     "data_inicio": "2026-12-03T09:03:12",
-    "data_fim": "2027-03-03T14:30:00"
+    "data_fim": "2027-03-03T14:30:00",
+    "valor_abertura": 17500,
+    "onus": []
   },
-  "last_seen_at": "2026-12-04",
+  "last_seen_at": "2026-12-05",
   "detail_fetched_at": null
 }

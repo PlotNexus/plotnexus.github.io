@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Covoada, Ponta Delgada, Ilha de São Miguel",
   "bedrooms": 5,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 204.96,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Induam16YXo3MmM3MzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.W_GoBTD5kKrD3AG05A-6n2BGgqTFAPDOQ1lGHH-w00E/image",
-  "description": null,
-  "geo": null,
+  "description": "Moradia T5 situada na Estrada Regional, na freguesia da Relva, esta moradia T5 beneficia da proximidade ao Aeroporto, ao centro de Ponta Delgada e a restaurantes, sendo distribuída por dois pisos, oferecendo três salas e cinco quartos, dois dos quais no rés do chão.&nbsp;\n\nO rés do chão dispõe de sala de estar, sala de jantar, cozinha, dois quartos e uma casa de banho. O anexo complementa este piso com uma cozinha secundária e uma lavandaria.&nbsp;\n\nNo primeiro andar encontram-se três quartos, uma sala, uma casa de banho, uma varanda e uma divisão destinada a arrumos ou outra utilidade.&nbsp;\n\nO quintal tem uma extensa área, ótimo para cultivo ou espaço de lazer. \n\nParque de estacionamento próximo do imóvel. \n\nAgende já a sua visita!&nbsp;&nbsp;",
+  "geo": {
+    "lat": 37.759495,
+    "lng": -25.719246
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,32 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-05",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Induam16YXo3MmM3MzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.W_GoBTD5kKrD3AG05A-6n2BGgqTFAPDOQ1lGHH-w00E/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Induam16YXo3MmM3MzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.W_GoBTD5kKrD3AG05A-6n2BGgqTFAPDOQ1lGHH-w00E/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imo1eTQ2NXczeXB4dTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NVOeC9zOBzHmPciMNJxjApkm4c1v6xcPXLCOIt-o3xs/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdybHY4YjRmaHF6cy1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.KDACFF4QZCB0PYImhwvhw1NZLkTLzPJzYqYr1_2IN8c/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImEwdHJ1dTEyZDh3NzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.s6jfo3DcxOt4JZz-0xjAn9fKUZrGFvPkUBGBxablh3M/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtsaDQ3ODFldmNzajItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Tl1OJAh7s_goY0vvVTm7t4Tm33TjMIdBe47nst8GJ74/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlheWpsYWJqNXVjNjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Crnt1W5HULJ8HeBnrE4HhW8YIdEg9tefAiA5H2wgFCc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imo2cHAxbDZueTBsdjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Qka0_b266ZYO1YVL56ztnaaWw2q7G0vBlo8wLg4gXaI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBneWMxZmYycm5qczItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ruMOrIIyxHw4mE14CdFZSRK2R3CFAI79Rgyeyvm_n-4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZ0MW51b2p2bmZ4azMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.L96v3ehpLXFJeuPCMPpswQPAh7l4XpvYO4PPcSv0mds/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVtYmM5MHh4djRxajMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.OZ5nedG48sjTfeE_oqfKdHlQOszC0C_aBgfZ43j1Qyc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImwweGxpOTB6ZXF1NTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.pSoZSjN2BpbAzFTKC79W9rmZMwKqsnsm_qVwyESwiuM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Img0c24zNDY0c3l2bzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.chXG8HtcV5F_3jtWNKPBrInnYJBKKkGxLXTG-h6eo1A/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjEwdjc5OHp2dmF5azEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dKrKYJdkBqZM9yLB6ADgjcqiA0rCsBMoTnktEQ0CGpw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjB6dDYzYWl0ZGwyajMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.fOMHnRGMa0I36H9SNRlgClan-iCBgr3BFCkSBtuPiHc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZqYzl1YzRkMDV0MS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.MgaBacCV0k8-VegmPVfnEs5_IKZVREZKKWmX_e0v3Ww/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImYwcWtpYTR2cnA1azItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.JQSCDgFuBfVSrYN_mPamliTz6PmZuNAUXTqiB0mRyCU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1ibGp0eG5jOHhncy1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.u9YMmw2_m0h6LZ3nrwmRR9Er4PphgniDmDDzwtDgaiU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNsMWhsMDZoNTkwcTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QIeQLwHBy-wLCNgAiOCalqVJo3nLjidezr6OFv0IKZ4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndzbXZwNzg1anV6ZjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Qln9lr47do0oJpjzeJ2OfGc3AwA7pFkAsR7r9104IzE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFpdmkzdXAzcmQ5NDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.IX9rsJQ_w8coPag1FoGvMmerA1cXxVjmL0fBBA67vCY/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 204.96,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 2004,
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-05"
 }

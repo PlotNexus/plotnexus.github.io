@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Parceiros e Azoia, Leiria",
   "bedrooms": 2,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 78,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1qcXhoaXliOXV0ZDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZVRY6paLzbLNoJvigrjwWT0_Nz8X0tr8rf_PQf35dXo/image",
-  "description": null,
-  "geo": null,
+  "description": "Descrição do Imóvel:\n\nApartamento T2 Novo para arrendamento na Urb. Aldeamento de Santa Clara, Parceiros a cerca de 2 minutos do centro de Leiria.\n\nLocalização e Envolvente:\n\nLocalização em zona habitacional na Praça de Santa Clara, Lote 126, Urb. Aldeamento de Santa Clara, Parceiros. Fácil acesso/distribuição automóvel e pedonal. Na envolvente existe oferta de serviços (cafés, escolas, padarias, supermercados, farmácias, etc).\n\nPrédio (conforme a Caderneta Predial):\n\n''Prédio em regime de propriedade horizontal. ''\n\nApartamento em Rés-Do-Chão.\n\nGaragem fechada.\n\nPrincipais Características:\n\n•Sala\n\n•Cozinha\n\n•WC\n\n•2 Quartos\n\nOutras Comodidades:\n\n•Cozinha Equipada\n\n•Roupeiros\n\n•Aquecimento Central\n\n•Video-Porteiro\n\n•Porta Blindada\n\n•Vidros Duplos\n\nCondições de Arrendamento (a aprovar pelo proprietário):\n\nIdentificação\n\nContrato de Trabalho\n\nRecibos de Vencimento\n\nIRS\n\n1 Renda + 2 Cauções\n\nLicença de Utilização nº429, emitida em 10/10/2023 pela Câmara Municipal de Leiria.",
+  "geo": {
+    "lat": 39.741856,
+    "lng": -8.82903
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,40 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-05",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1qcXhoaXliOXV0ZDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZVRY6paLzbLNoJvigrjwWT0_Nz8X0tr8rf_PQf35dXo/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1qcXhoaXliOXV0ZDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZVRY6paLzbLNoJvigrjwWT0_Nz8X0tr8rf_PQf35dXo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImplMG96M2Fsc3J1cTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.AXq44r9Gfsws23IUS0wjvhFbNP-rYmuukO6x1Khwts8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImMzZGYwdTYzNGd5eTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Uv3-WoHjrEkV44BTDTrVEsrSzF-1FtS9wTs-ZM47wQ8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRpYTFuczBkZTNyYjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.eOiELBw2zqFECsk7l2SauUVcb4zmTA9-xuNbZBqAA90/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5zZDMyZGRjb2VnOC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.aTt4_tnCHrxVFDh4rImT7qvxMFzer5Y2-N2PTTLlR_A/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBkOHE3ZnZiYTJjbTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Q9Y82DHHseDuthtoaSz2CFh1wXrg4INc0WhkvXsBkPs/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhoNHlxNGl6a2RzNS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.fTDmQp_yDY0y6myYR0uMPv-1OAmGtL2nExwk-GT1d2o/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJhN3c2cDh3YmcyZzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.TlomQ2kC04RERi91bSyGOE6XlT0IFTEZNdl3nYmwS60/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBla2k1cjkzazd0MzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cRChZ6PQ14hhmyZDz-UdoC5_707DJpdcpEYsPQXyNxI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFuZTh3MjEwYmhkeDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._pXYr8IB4tM3MfiZN_2edhgTbp3t295Bi-Bv28Ogvb0/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZ5OGh1NTcwd21hMy1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.4I3hguMaiSPuvtyD4ovYTjMlEfss_hiPggU3xXMqDUU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFxY282MjBpbHE4bTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.U5ZzTVD2U376TF9X9BrO8p8gUJbMXs6pwKK7ArTQl7s/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNsZXNndjFiZHo1MTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9sRv6PCPgeidWZ330il0UhEON_8m1tAqegYV68oExA4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imp5ZnZtaDA4bHVqNjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9dXIcbBxjtTnShtR4H0T2xSLaVPv7Z3BCaoiKsXs4bg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImR4MmFndGZnMTkyYjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.3d5OIcaiD9IYThz1uP69O1_kk7knvul6fjULzJ3Q7LI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdmamduNjdwMDh5dzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aD5q3qLOW2t2cvOsQZi2dSUVa4AJ-nTrZ_eRARFyO-A/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imx0d3hreDc3djFzeS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.QmTmoh-xmek8FjJMdY40EC7aspNlSFf253Fthy33-9w/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImM1MmxmcHNqcjRrajEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.06O1QtDvNtvni68zRIlagj06ykv9F84se_VtaU5QNbA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRjcnZmYjU0NXQ0NTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.axvhNb5EIe49ozIQ5QM-MdUzP5DOMU6BXx6ZV3RnYS8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImkybndyYnNvN2FnaTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.3i_v5rwdJNkfUwmFi6xyTlXSmT7xoBHwC9bWSPdQ_RQ/image"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Aquecimento": [
+      "Aquecimento urbano"
+    ],
+    "Equipamento": [
+      "Frigorífico",
+      "Forno"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 78,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "A",
+  "detail_fetched_at": "2026-12-05"
 }

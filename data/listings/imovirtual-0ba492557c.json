@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Labrujó, Rendufe e Vilar do Monte, Ponte de Lima, Viana do Castelo",
   "bedrooms": 2,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 75.78,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpjeW85aG5yOWt6NzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.3DZ_j2BkCMB0uTYbyTvHmemzVznPr5UlLmHGol-wT0A/image",
-  "description": null,
-  "geo": null,
+  "description": "No coração do Minho, em Labrujó, encontra-se esta encantadora casa em pedra, inserida num generoso terreno de 1.904 m², ideal para quem procura tranquilidade, natureza e autenticidade.\nA propriedade conta com 237 m² de área bruta e 75,78 m² de área útil, mantendo os traços da arquitetura tradicional, com grande potencial para reabilitação e valorização. O amplo terreno oferece inúmeras possibilidades: jardim, horta, zona de lazer, piscina ou até projeto turístico, beneficiando de excelente exposição solar e envolvente verde.\nLocalizada numa zona calma e rural, mas com bons acessos e a poucos minutos do centro de Ponte de Lima, esta casa é perfeita para habitação permanente, casa de férias ou investimento.\nUma oportunidade única para criar um refúgio com carácter, onde o tempo abranda e a paisagem convida a ficar.",
+  "geo": {
+    "lat": 41.85498,
+    "lng": -8.54176
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,15 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-05",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpjeW85aG5yOWt6NzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.3DZ_j2BkCMB0uTYbyTvHmemzVznPr5UlLmHGol-wT0A/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImpjeW85aG5yOWt6NzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.3DZ_j2BkCMB0uTYbyTvHmemzVznPr5UlLmHGol-wT0A/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InFvdDZ5cjByeXk2ZTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._NOdowc7-ynZgkyQ7GgvLqWpVTMf4wrmN2cTsSsRTwo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlocDk4MzliZmxuMjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.s8_g8EUiqKC9GyxZ852QGgB7VoFtBxhBWAeWQNmMa9E/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 75.78,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "F",
+  "detail_fetched_at": "2026-12-05"
 }

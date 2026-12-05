@@ -7,19 +7,23 @@
   "location": "Alenquer, Lisboa",
   "bedrooms": null,
   "bathrooms": null,
-  "area_m2": null,
-  "image": "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_4058/18012017135952_1_800sm.jpg",
+  "area_m2": 0.644,
+  "image": "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_4058/18012017135952_1_800.jpg",
   "images": [
-    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_4058/18012017135952_1_800sm.jpg"
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_4058/18012017135952_1_800.jpg",
+    "https://www.e-leiloes.pt/files/Verbas_Fotos/verba_4058/18012017135959_1_800.jpg"
   ],
-  "description": null,
+  "description": "Prédio rústico composto por vinha, oliveiras, macieiras e dependência agrícola, sito em Mato Ramires ou Mato do Ramires, freguesia de União das freguesias de Abrigada e Cabanas de Torres, concelho de Alenquer, descrito na Conservatória dos Registos Civil, Predial, Comercial e Automóveis de Alenquer, sob o nº. 196/19891009, da freguesia de Cabanas de Torres, e inscrito na respectiva matriz predial rústica sob o nº. 39, secção H.\n\ncomposto por vinha, oliveiras, macieiras e dependência agrícola.\r\nNota:\r\nAs áreas indicadas servem apenas como referência pois não foram feitas medições exatas no local. Antes de efetuarem propostas, os eventuais interessados devem inteirar-se das qualidades e características e todos os outros aspetos que considerem relevantes.\r\nCom a apresentação da proposta, presume-se que o interessado tenha inspecionado o imóvel e conhece as suas características, declinando-se qualquer responsabilidade pelo seu estado de conservação.\r\nO imóvel é vendido no estado que se encontra pelo que os interessados devem proceder à verificação prévia do estado do bem. A falta desta por parte do proponente não determina nos termos legais a anulação da venda.",
   "features": null,
   "estado": null,
-  "area_util_m2": null,
-  "area_bruta_m2": null,
+  "area_util_m2": 0.644,
+  "area_bruta_m2": 0.644,
   "ano_construcao": null,
   "certificacao_energetica": null,
-  "geo": null,
+  "geo": {
+    "lat": 39.14631188,
+    "lng": -9.06702641
+  },
   "source": {
     "name": "e-Leilões",
     "url": "https://www.e-leiloes.pt"
@@ -31,8 +35,10 @@
     "valor_minimo": 16000.4,
     "licitacao_atual": 0,
     "data_inicio": "2026-12-02T12:48:56",
-    "data_fim": "2027-03-02T14:30:00"
+    "data_fim": "2027-03-02T14:30:00",
+    "valor_abertura": 9412,
+    "onus": []
   },
-  "last_seen_at": "2026-12-04",
+  "last_seen_at": "2026-12-05",
   "detail_fetched_at": null
 }

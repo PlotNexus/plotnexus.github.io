@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Rabo de Peixe, Ribeira Grande, Ilha de São Miguel",
   "bedrooms": 4,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 135,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJydjJlam5pdXlqdDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.N9lpKi0q56CS5_qgHxn7wKgxn3G-xaucKFyZHySduGI/image",
-  "description": null,
-  "geo": null,
+  "description": "Moradia T4 para venda\n\nÁreas generosas, acabamentos de qualidade e o privilégio de viver numa das zonas mais pitorescas da ilha de São Miguel. Esta moradia distingue-se pelo espaço que oferece e pela liberdade de o adaptar à vida da sua família.\n\nCom quatro quartos e oito divisões no total, a casa tem espaço para os momentos em família e para a privacidade de cada um. Pode reservar um quarto para receber visitas, dedicar uma divisão ao trabalho ou criar um espaço de estudo ou lazer. As áreas amplas dão-lhe margem para mobilar a casa ao seu gosto e ajustar a utilização das divisões à medida que a família cresce ou as rotinas mudam.\n\nOs excelentes acabamentos valorizam o interior da moradia e destacam-se numa visita. Ao percorrer a casa, poderá apreciar a qualidade dos detalhes e perceber como a dimensão das divisões se traduz em espaço para viver, conviver e receber.\n\nA localização completa o que a casa tem para oferecer. Inserida numa das zonas mais pitorescas de São Miguel, é uma oportunidade para quem procura uma habitação familiar com boas áreas e quer fazer do encanto da ilha parte do seu dia a dia.&nbsp;",
+  "geo": {
+    "lat": 37.816246,
+    "lng": -25.581438
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,32 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-05",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJydjJlam5pdXlqdDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.N9lpKi0q56CS5_qgHxn7wKgxn3G-xaucKFyZHySduGI/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJydjJlam5pdXlqdDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.N9lpKi0q56CS5_qgHxn7wKgxn3G-xaucKFyZHySduGI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjljengxeDBlNTd3ZTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.HIRgRCj434gz-FCry3s_R2HJEDjgqkaGSidlA8861hg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InBubzB3aGQybm82ZjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.FMIELXpyxomMA84z5ProdKYf68M0KAmE1qCjSoXJ9wk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhrYXZsczRydHo5ZTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ld3fXiVaby4AVEPwX3YNgKdlUTKmwjkqQzoPu49crAc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjQyYWV5b2xkZDEwODItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NopA8gpmsYPmYhYm6AomNXM3_L6s96_SG9wvSpcTvOU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZsN2Iyb2s2NnlrdC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.UY87gaEGaN0quPhwXsKUKjPY_x4T8Gi3Vd1D-YgrM38/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF3c2p3bjBheGFueDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.oE7JBpWmhzuEyRUy0D8CgF-FOH0E8X9dlRa7wx0Xdz8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdkdTB1cHF4dW05YzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.bdFu8p2sXr85HWNaqpLOblWww-bXUyB7FH8Ivo73wTc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBzaWJsbjVjcDg3OTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.XqwaGFUVad0f2YqvIREJCKCMjtCqpRFZK3ToypBg_Mg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdmbDhuaWVsbG0wYzItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.nr3Bwk9-aATnqRo0o5yogeAf3Z2jBs7poSpBKHdCExM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImxnYjFzdjkzYmgyZzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZP5fU8oBxPEQuPLlN52aQPfpXoaGOSLtbly72UnV98M/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZuMGZqcmtkM2UzZzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.-rqSHRSDcR6MlBqTuDFtxB9bMNTIzlW1FHT9ou_EbsY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inp6NzM1ejFyMDIwaTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.fdd_plfV6iclyxhq6BTXfVx62JhiXuRGypsrbAr9CAA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImljenE5NmhsMXo5NDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.oK00DgxoefR6ShNbWFQ9wSaWtHdreSjrXWu33YS7p3M/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imoxa2ZlYTlxNmNpNC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.nvo2OWjGnzm0eK6lBH-7cQmEwMTSGaf9-AAWMz-1psE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InQ5eTlxN2lydTk1azEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.EoZvq0EjKL390mQyeeyJVg7Ui9vYDx8WlgE1i-_-yaU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZ2YTF6dG93dDM1Ni1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Hf_PspGQYwwBz5VviL5KZPHIYQObUlS9s4k6wZy1R7E/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjB0dWNmMTVoMjAwbTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YsW9dIHYXHy5fFhY9olMh6AP288U2zv_PznHopwSt9Y/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJ1b3Y2ZjkzNGQ5My1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.ifuNZTVln7L3ypNqbQ7GM7jg4A04FfI2gv1qJrT9foE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InU5bnJ4cXVqMW5sNi1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.estDiaAJJ7eiPd7pvTTVC6KhBBcEGM7bSSasovjiYTM/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 135,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 1987,
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-05"
 }

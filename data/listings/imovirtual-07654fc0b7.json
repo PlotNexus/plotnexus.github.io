@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Faro (Sé e São Pedro), Faro",
   "bedrooms": 3,
-  "bathrooms": null,
+  "bathrooms": 3,
   "area_m2": 90,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFweWRkNzg1ZzBoaS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.znGWuj7QHnXQmmH468wKahGMbsEh84hS_OdwdsDarpA/image",
-  "description": null,
-  "geo": null,
+  "description": "Apartamento em Rua da Atalaia, Faro.\nDisponível a partir de 24/01/2027.\nEstadia mínima: 1 mês.\nCaução: 3825 €.\nReferência Spacest: 137043\n\nApartment in Rua da Atalaia, Faro.\nAvailable from 24/01/2027.\nMinimum stay: 1 month.\nDeposit: 3825 €.\nSpacest reference: 137043\n\n*This listing is only available for rent from October 2024 to March 2025.\nKeep in mind that in order to book this property a 1-month minimum stay is required. If another reservation already exists, choose the next available date.\n\nRefurbished and tastefully decorated, this duplex villa located 750 metres from Faro Dock offers large areas and outdoor areas. Suitable for families or groups, it accommodates up to 5 people looking for a comfortable space with everything they need for their holidays!\n\nWith an excellent luminosity and a modern and elegant decoration, this 2 bedrooms villa and 1 office with sofa bed has amenities such as air conditioning and wifi!\n\nOn the ground floor level, Pink House features a fantastic living room, kitchen and a pleasant outdoor patio where you will find dining and barbecue amenities. This floor also offers a complete bathroom. \n\nAt the 1st floor level, the house offers 2 bedrooms, one of them en-suite, and a third bedroom transformed into an office. On this floor there is also a complete laundry room and another bathroom. The upper terrace is accessible from the first floor and is equipped and decorated to offer a comfortable space, ideal to share a drink, while being lulled by the calm of this place.\n\n \n \n\n- This accommodation does not accept groups of young people (Up to 18 years)- No smoking- No pets allowed\n\nCheck-in from 16:00 to 20:00 Every day Check-out Before 11:00",
+  "geo": {
+    "lat": 37.02076,
+    "lng": -7.93616
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,43 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-05",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFweWRkNzg1ZzBoaS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.znGWuj7QHnXQmmH468wKahGMbsEh84hS_OdwdsDarpA/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFweWRkNzg1ZzBoaS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.znGWuj7QHnXQmmH468wKahGMbsEh84hS_OdwdsDarpA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtuZDdhaHgxMG5uaDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8J5U6vFfGbj7hzEfbtC-ovp-qKIWjwAM2g4LqSTRPGs/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNibHFnYW9ld21yNzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KGgMYH-WRRghschBANECM0F_gs5hLXVFe0IQxSnqSC4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inl3YzR5bGo0MDJ5eTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.4ZtZ6j9R9SiLWTzmHva4QlmctQbVFHdms2emoXNwO_k/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InRsbDIycTR0bjlyYS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.j8hyrznJZ0BuWQdIxFjojwLv-zRNFdm9LP1Vq0c_ABU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InZ4Z3F6N3Z1d3lqYzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.4FxSrzKDlY3fLSL_cFbxsewZMJGcQs9j-eeCI0S3uz0/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5zbG1reTI3MzQ5YjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.XheLT0SM3o3Z1Y3qJZQXqsxGIhchdc9_qLAoF1zkPTY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRidXBlMTk5azF0YzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dnkJjRBwykzDIJZgP8qcZpcyJ9aYBYRljLh3_47II68/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijc2YjBwem41c2tpbDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.C3N0yOPvi6Y6jYcmXIsCdjCRINBy4_g3uoiQmbBtA0g/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndiYmU0MjA1cnZkOTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.cBVU-vXqhZBd2Cck24caM3TwTF75l-4wJ7d7US7SsUg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJjc3g0OThrMGJxOTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Svo8ptswjS0SwmWbX5VFrGSg3lEXNYAv_bbpHp2LDfg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InQ5MnYzYWlkMWExZDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.VpDTFelUHsyCROfwRWEue7a8_gWdabjstNiW6YnT-HE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNnMm5ra3RmZ3dlbjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uEyQJciCIZhUL3WLyZu08elIt9OHLf4bMWPSYo41uGs/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhhamU0MXh4cjRvOTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.paWs83qAi1_o4k9_S3MmQa_mN9u61yrcBLLIcJn8pqQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InlrYjFidWF0czA2MTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.lqN1ChsIW21I1wOPiQ0z0xcMRNSwUM9a7tHKT01rBRo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFvdmZzZjJmbTJtbTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._cx-CGulLoNeS5CaRBqFhxm6c4g4tAwo8mk5t5-DGyo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ1NjgxaDJwazJ4MjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.pjcLFfyWk_5m6EFFOrtiQkvl7kg28kaMQSJ8PwLY5is/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im52ZWtkZWthdmJrdTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.luyoS6OgmEP8vFKLw1D1pV8mGbPRcg4eBZ_7OhHDi_E/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNjN202b2dkbG93by1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.U7zSAkDckKyOvevSqktdNof3LGtbHvhnpjmFnFw3ecU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjcxdHhoZHl4bjdraDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.tktba7-1ghlOQRE72WKcU8enCtkkuxdbG-RCTX83Z_w/image"
   ],
-  "features": null,
+  "features": {
+    "Equipamentos": [
+      "Terraço"
+    ],
+    "Equipamento": [
+      "Mobilado",
+      "Ar condicionado"
+    ],
+    "Multimédia": [
+      "Internet"
+    ]
+  },
   "estado": null,
   "area_util_m2": 90,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-05"
 }
