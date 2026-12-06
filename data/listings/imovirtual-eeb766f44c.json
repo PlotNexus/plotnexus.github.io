@@ -6,26 +6,39 @@
   "currency": "EUR",
   "location": "Santo António dos Olivais, Coimbra",
   "bedrooms": 2,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 60,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJuaDI3ZnRocWtmcjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e11S4RB2q3lB1cMINQpxJZJnlFVN-hC-l_dLVs8UL7Q/image",
-  "description": null,
-  "geo": null,
+  "description": "Excelente oportunidade para adquirir um apartamento T2 NOVO inserido no empreendimento Quinta da Maia, em Coimbra.Localizado no 2. º andar, o apartamento dispõe de lugar de garagem, cozinha equipada e arquitetura contemporânea.Principais características-T2-2. º andar-Lugar de garagem-Varandas-Cozinha totalmente equipada-Acabamentos de elevada qualidade-Excelente exposição solar-Empreendimento novoEntrega prevista no final deste ano.O negócio será realizado através de cedência de posição contratual.Não pretendo ser contactada por agências imobiliárias.Para mais informações ou esclarecimentos, entre em contacto.",
+  "geo": {
+    "lat": 40.209774,
+    "lng": -8.402558
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-novo-quinta-da-maia-coimbra-ID1iJbV",
-  "published_at": "2026-12-05",
-  "last_seen_at": "2026-12-05",
+  "published_at": "2026-08-10",
+  "last_seen_at": "2026-12-06",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJuaDI3ZnRocWtmcjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e11S4RB2q3lB1cMINQpxJZJnlFVN-hC-l_dLVs8UL7Q/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJuaDI3ZnRocWtmcjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e11S4RB2q3lB1cMINQpxJZJnlFVN-hC-l_dLVs8UL7Q/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdxYWxsNnRodmFtYzEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._-J4YkLefF1DLl55tNxZhpcVRO3VcXVgTTb7aaNvG_w/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InE2Y2JweDd1OHJyZjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.PdHl7yTWeb6ZKlKtnsQ7N0bXNA2hp-80yJwimiibgdM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjU2OGl6ZTIzZDAxMzItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.NURvvK0pP_ptXtLoTB6zGUkYgbp3ROWlBAhO4dJLtk4/image"
   ],
-  "features": null,
+  "features": {
+    "Equipamentos": [
+      "Garagem",
+      "Varanda",
+      "Ar condicionado",
+      "Elevador"
+    ]
+  },
   "estado": null,
   "area_util_m2": 60,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 2026,
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-06"
 }
