@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Almancil, Loulé, Faro",
   "bedrooms": 5,
-  "bathrooms": null,
+  "bathrooms": 4,
   "area_m2": 676,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI2cmxmNXZyZXJjdTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2WNYsZe3woQI3K1eQUre-FX93gztAJptB1OT_NvCsY8/image",
-  "description": null,
-  "geo": null,
+  "description": "5+1-bedroom villa, 676 sqm (gross construction area), with outdoor and indoor swimming pools, garden and terrace, set in a 1400 sqm plot of land, in Quinta do Lago, Algarve. This villa is spread over 3 floors and on the ground floor there is a large living and dining room and a fully equipped American kitchen with island, with a terrace and view overlooking the garden and swimming pool. The first floor has a living room with fireplace, a fully equipped American kitchen with island, three suites with wardrobes, and safe. The upper floor has the master suite with walk-in closet and a superb view overlooking the surrounding nature. The basement has an indoor pool, spa, sauna, games rooms, Turkish bath, gym, laundry, and an en-suite service bedroom. Garage for two cars. This villa has abundant natural light in all spaces.\n\nLocated in the prestigious Encosta do Lago development in Quinta do Lago, it is 2-minute walking distance from the lake, 5 minutes from the famous Shack bar/restaurant, as well as the wonderful walkways, 10 minutes from the famous Campus sports complex where a variety of sports are available as well as delicious meals at the Danos restaurant. It is also 5-minute driving distance from the golf courses as well as the well-known Quinta Shopping where you can find a variety of shops and services. 25-minute driving distance from Faro International Airport and a two and a half-hour drive from Lisbon.",
+  "geo": {
+    "lat": 37.039494,
+    "lng": -8.028757
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,39 @@
   "published_at": "2026-12-04",
   "last_seen_at": "2026-12-06",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI2cmxmNXZyZXJjdTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2WNYsZe3woQI3K1eQUre-FX93gztAJptB1OT_NvCsY8/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImI2cmxmNXZyZXJjdTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2WNYsZe3woQI3K1eQUre-FX93gztAJptB1OT_NvCsY8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJlMGV6ZDhpOTlhai1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.sBc_S16qOVYoDekfIX2jtdRhEht_dEKgzjwCrlS54FY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhhcTllbGV0bXhxdzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.OTEboHsZTEn55yZHj7Lyn7vq5OY05MeyIrRIdHgtakI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdzOWV1ejJoOHFsNTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.rNIzcIYcMkwD9qNIXiiGHFoS8BC-skvAjr05ssOVLxE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR5OWJ0bm1jcGdzNTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KPHE9IrIeRB4tw8QXVbGMvOvS4WwN0T1SVUREPhvRtI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdkenRmYXg5ZDk2djEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.R-MiPPlkcYGxQn_H7q9MhLHJ2NL5wq5PI00dnCUb2Xw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRuOHRjcnZ4MHU3dTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.eMd1Mx5leHD8Xvd-EnkbyNPdMHaW-KkYEH7ADhrd3LM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNnczE3cWI0dHUwcC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.bTqGg4G9lWO8YzPoO-QugV3CnY2a-F5Md1jUG5sD420/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InRybWp1bTJkcDNubzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.DrVZgqIZZW5LCCQfnSQsm68ZQPNDtGZ9l6h6gMu0zhk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjUzdXFla2RxMWtlLUVDT1NZU1RFTSIsInciOlt7ImZuIjoiNjlubHBhN2VjcW03MS1BUFQiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.ysPDeW8AWO90hW8SUOT0zfk4vaC-BW9dfsi7gQ3FkJI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inpmb3o3Mnd3aXd1NjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QVsW3mYsr2BSfr9ZiN-YKEQhKEPuSbmp7RmOgbCQsfo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijl2bXJuOXUwcnV1NTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.F7ji0L8nbYoqVWMJBAx5wN8N5BzhT7XZuj3HLM0dFPo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im16NXlpY3AyenZhaTEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aNL3-7J1P7KTHJcQG6mhvIyCayIxaFzvLv4YFKcAeYE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjV2dzFidHFod3RxbjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.WDBO3cccwHkhMOY6ubYsN9X4es7dBtu9fjzeAktpzNc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1lN2h2Z3o5anpmNDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KM4Hr5GX84jzYtBqqADXRii48tgNRjDNq_pCCzkxfn0/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBwNnNnc2lyMTVwby1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.494f1WSMeB1Dx2-6ogHD0FyQc4rVKf6X2fmv0d4wuhc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InF6d21sY2NnZHduaTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.IC5qfmfKgXd7MBg_u91juQIJz1_7MlaXaq4hLjsOpOQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVnbWo3bmtraWRwNDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.OOl0vIp16_eb48NWJ-IEum9jX8a6ZxPvFgN0j5jOYgM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjJicjFwZmdnNjRkeDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.VepGUiHN1ejlv3WFJHbcQ9w6VF_4UmeRoomf3dnck0c/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImkxcWExM3QzZ3d1ODItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.pN7sT1TTmI_6hrUySFQ3dwu6ZXM5eFg35bz5xNibnqE/image"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Equipamentos": [
+      "Ar condicionado",
+      "Jardim",
+      "Garagem",
+      "Terraço"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 676,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "BMINUS",
+  "detail_fetched_at": "2026-12-06"
 }

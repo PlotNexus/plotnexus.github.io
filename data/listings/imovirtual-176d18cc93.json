@@ -6,11 +6,14 @@
   "currency": "EUR",
   "location": "Selho (São Jorge), Guimarães, Braga",
   "bedrooms": 3,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 258,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpqcGNyaDBpZjVuby1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.lAvCz1MceSuN3lmd6sMh5onhsr5kQKE-OFPuuFtgf4k/image",
-  "description": null,
-  "geo": null,
+  "description": "Apresentamos esta excelente moradia T3 em Selho (São Jorge), Guimarães, uma solução pensada para quem procura conforto, funcionalidade e qualidade de vida, numa zona residencial tranquila e com excelentes acessibilidades.A moradia destaca-se pela sua arquitetura moderna, áreas bem distribuídas e excelente aproveitamento dos espaços, proporcionando um ambiente acolhedor e funcional para toda a família.A zona social assume especial importância, com uma sala ampla e luminosa, ideal para momentos de convívio, complementada por uma cozinha funcional e preparada para responder às necessidades do dia a dia.No exterior, os espaços de varanda/terraço permitem desfrutar de momentos de lazer ao ar livre, enquanto a garagem acrescenta uma importante componente de comodidade e segurança.A localização é outro dos pontos fortes desta propriedade. Situada em Selho (São Jorge), encontra-se próxima de comércio, serviços, escolas, farmácias e outras comodidades, beneficiando ainda de bons acessos às principais vias rodoviárias e ao centro de Guimarães.Uma oportunidade ideal para quem procura uma moradia T3 para habitação própria, conciliando tranquilidade residencial com a proximidade de tudo o que necessita no quotidiano.",
+  "geo": {
+    "lat": 41.433834,
+    "lng": -8.356027
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -19,13 +22,39 @@
   "published_at": "2026-11-27",
   "last_seen_at": "2026-12-06",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpqcGNyaDBpZjVuby1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.lAvCz1MceSuN3lmd6sMh5onhsr5kQKE-OFPuuFtgf4k/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpqcGNyaDBpZjVuby1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.lAvCz1MceSuN3lmd6sMh5onhsr5kQKE-OFPuuFtgf4k/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZyZGJnaHNremd1ZTMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.awCHjZVFmKGwQ67_-0P6Jh45Egoxd2qdRoJqDN6AFwY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9jcHl0OGx4dDA3ZjMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.QN-OSKNBDkTATDykCWjrvca7B1IqAr14chrDJEQ3ASM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjM3eHJ5cDVjMHJxaC1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.atIv_6RaOYrS7cUTmpgZTecAoMAWP3MxGo3c-cXysrE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImUyMnQ5cm9qcTQwZTMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.AAW8C8ael7j81TqencAdR-KV9afZ1Z-h_7Rr2acgxME/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjgyZm1uNjR1Y2RtbzMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.FcDVFO9201LZha_bJhsTECpCtG-T4eIFDKs726PAdD8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImV0YzlqOHg0OHk1eDItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.YikPb36T6UROqKIBquGMs7rMvT3kcd1Sx-1Bl3Fg-Tk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdtaXFwc2M1M3p6aS1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.rS0B9PWgrkt8djuyPGuNkA0tfKnDXpOR0lb55ELqE9Y/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Iml1eHBwZmNvaGh0NDItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.7-i-gkHS9frihz2xkCpfMHuMFZcsDPidn2UmPeM2Q2U/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjE4MjUwbGRyeHFjeDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.omguU7nWxZrV53umlp-5QE6aDkMgRlEddIzNMs2QP6k/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InY1MDJhcGM2ZTU3cDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.UEwGUf9qTkPYbbfjO-o0IsVvm8sYrLSeBWJugnOGr6Q/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Inh2bDEwemdlc2drajMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.RCKa6Xj9cLEzOxDNnXFHlwn9yqMLmeUq7OYuqjl19G4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im40Z3dtZWFuZTZlci1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.rj8WTt2BUFTXo48HeKEbQPknph4oWDbEv-oQzi-UaF4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVyMGw0bjhuYmgwdzMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.O-NOaT_PO39jlmOEBVxCbDbsbC2-HVGeh9wp5rJwzm4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjBiOWs3NHV2MGpuZjMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.2FiuOm72T0RqTAbePyRAv_IyFCw_qipdkwqGsLrbwGU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImVxbnpxN29zdGp3bjEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.scS_PrPkG-BkC4XOfkkREHll7lwdcjUSMl9S_-rJWjM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im9yYjF0ZmcxbXJzeTItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.qxQ5YTgY1AIHSXmv_DZQb0z6rGd0KwJsgte4VFcUR_Y/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFjaWd1N2d6NHE2bDMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.mWUltzbBFra5bFJPTJUmbA0-fEJx_Eh9Fnq7x4atNE4/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InhhNTVmcW1wMmNqajEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.4-PoZ1B4G1b6jlZs5eoW5OLpUEcs07fjFqVbTeh71Sw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im1obnoxaGE1bjUwOC1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.8tWZwyj-YPpUjPF3wjjC-8Bl6lFFfqLK2JpAse51GJU/image"
   ],
-  "features": null,
+  "features": {
+    "Equipamentos": [
+      "Garagem",
+      "Varanda",
+      "Jardim",
+      "Terraço"
+    ]
+  },
   "estado": null,
   "area_util_m2": 258,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 1989,
+  "certificacao_energetica": "D",
+  "detail_fetched_at": "2026-12-06"
 }
