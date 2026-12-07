@@ -86,15 +86,17 @@ function timeBudgetExceeded() {
 // residential connection). Moved to run-remax-manual.js, folded into
 // run-full-scrape.bat.
 //
-// CASA SAPO isn't registered here either anymore — confirmed via a real
-// run's logs (2026-11-03) that it now 429s on every single request from
-// GitHub Actions' IPs, exhausting all retries ("continua a responder 429
-// depois de 4 tentativas"), while the exact same scraper works fine from
-// the Pi's residential connection (see run-dietpi-scrape.sh, which still
-// covers this source nightly via index.js). Rather than drop it
-// entirely like RE/MAX, it keeps a once/twice-a-month run here too, as a
-// backup/cross-check against what the Pi has been collecting — see
-// run-casasapo-backup.js and casasapo-backup.yml.
+// CASA SAPO isn't registered here either anymore, same reasoning as
+// RE/MAX above — confirmed via a real run's logs (2026-11-03) that it
+// 429s on every single request from GitHub Actions' IPs, exhausting all
+// retries, while the exact same scraper works fine from the Pi's
+// residential connection (see run-dietpi-scrape.sh, which still covers
+// this source nightly via index.js). A monthly GH-Actions-only backup
+// run was tried (run-casasapo-backup.js + casasapo-backup.yml) on the
+// idea that it was just rate-limiting rather than an outright block, but
+// both real runs (2026-11-15, 2026-12-01) hit the same 429 on literally
+// every single query and collected 0 listings before timing out - a
+// hard block, not a backup worth keeping. Removed.
 const SOURCES = [
   {
     name: "imovirtual",
