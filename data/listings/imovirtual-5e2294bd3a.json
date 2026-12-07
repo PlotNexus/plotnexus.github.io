@@ -6,14 +6,11 @@
   "currency": "EUR",
   "location": "Buarcos, Figueira da Foz, Coimbra",
   "bedrooms": 2,
-  "bathrooms": 1,
+  "bathrooms": null,
   "area_m2": 88,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhsZDdpbW1pZzJnMTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6L7ARxZezeFj1p3ymZqWGbVOulP5Iguh6YJiOMQ8oH4/image",
-  "description": "Usado em bom estado, situado junto ao casino, r/ch.",
-  "geo": {
-    "lat": 40.16043,
-    "lng": -8.87384
-  },
+  "description": null,
+  "geo": null,
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
@@ -22,22 +19,13 @@
   "published_at": "2026-12-07",
   "last_seen_at": "2026-12-07",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhsZDdpbW1pZzJnMTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6L7ARxZezeFj1p3ymZqWGbVOulP5Iguh6YJiOMQ8oH4/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjN4a2ZnNDMzMGVlbDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.sY891R74UymeSEcKYgQewgq52PgvJe7TP_dmFjdWy5k/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImdsaTZiMmJpdHRmZC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.bXk_tVshUI-7c5azBSirgTQ4hdl0acrGz_Bt6Uush2M/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjIxcnJhNGNqMTB2OC1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.NFa2SmqsCODk5qOehENgJhTVzg1QlD0RVNF3AWJN6Z0/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ind6bnpuNXV4c3g1djMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.lGeNNtWAanuwKIUSnN_UUiTqu9u2WcRHoU0E-8hUUkk/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImE5bGVrcHgydXV0MDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.LakbFQRC9trg_esNATjDNAJcdF0Yn8jGOJ5qmw-HBhA/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImQ1dW5sY3hxNzEzbTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.aK38uqdu8rns6Qm9HYfQXwNrO7RBzjaSq8QmbNkvRKg/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im01bnZlNmw3eWRtdzEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.onc-kJD6D-GPRLZFnjIVDvV3jP6_Ofsyf8LsIFtDrUg/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InIybjN4d2I2dWU5NDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.Aqrhgjk7VpPnqsoCf0XlqUxhDn6mpYgsjslJhvketKA/image",
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjRkcXNhd2FrZzcwbDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.MOi1HQurcrNj_wZPfsPG1FrHpCFfx1wBCJB9K0cN-84/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImhsZDdpbW1pZzJnMTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6L7ARxZezeFj1p3ymZqWGbVOulP5Iguh6YJiOMQ8oH4/image"
   ],
-  "features": {},
+  "features": null,
   "estado": null,
   "area_util_m2": 88,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": "C",
-  "detail_fetched_at": "2026-12-07"
+  "certificacao_energetica": null,
+  "detail_fetched_at": null
 }

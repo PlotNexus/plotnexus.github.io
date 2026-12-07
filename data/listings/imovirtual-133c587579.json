@@ -6,26 +6,49 @@
   "currency": "EUR",
   "location": "Crespos e Pousada, Braga",
   "bedrooms": 4,
-  "bathrooms": null,
+  "bathrooms": 3,
   "area_m2": 306,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImloOGN0cmdkMDc2cjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.of1XoKACCCT20HnTI_lhEMGh2gAO-Y3gAWiN6i6yuc8/image",
-  "description": null,
-  "geo": null,
+  "description": "Fantástica Moradia Individual T4 + Escritório (2 Pisos)Arquitectura modernaExcelente exposição solarZona tranquilaA 10 min da Universidade do Minho, Instituto Nanotecnologia, CLIB, Hospital de Braga e Faculdade de Medicina1 Master suiteRevestimento exterior térmico com sistema ETICS (capoto)Sistema completo de ar condicionadoRecuperador de calorZona de salas e quartos com soalho flutuante AC5Carpintaria lacadaBomba de calor de 300 ltsEstores eléctricosCaixilharia em alumínio com vidro duplo e corte térmicoLavandariaChurrasqueiraPré-instalação de alarmeLigue e agende visita.A BORNLAND – Negócios Imobiliários, oferece um serviço personalizado aos seus clientes, destacando-se pelo conhecimento profundo do mercado imobiliário na região de Braga.Oferecemos uma vasta carteira de imóveis, como: Moradias (térreas, geminadas, individuais), Apartamentos, Terrenos (residencial e industrial), Quintas, Armazéns e Lojas comerciais.Se pretende comprar ou vender a sua casa / apartamento / terreno, entre em contacto connosco.",
+  "geo": {
+    "lat": 41.60486,
+    "lng": -8.36149
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/fantastica-moradia-individual-t4-escritorio-2-pisos-ID1jdOp",
-  "published_at": "2026-12-04",
+  "published_at": "2026-11-16",
   "last_seen_at": "2026-12-07",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImloOGN0cmdkMDc2cjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.of1XoKACCCT20HnTI_lhEMGh2gAO-Y3gAWiN6i6yuc8/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImloOGN0cmdkMDc2cjItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.of1XoKACCCT20HnTI_lhEMGh2gAO-Y3gAWiN6i6yuc8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5nZWVlZHM2Ymk2NzMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.9vNCMZv6hlma6fVZpnW5ibWXB5fBC4spz2H8wdWe5U8/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjNydDA1NzJod2d0cjMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.7Y3FCoEaNXE0JvGBSI7eb5Um_GkdDno8h2IJDw53CbY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjAyNng0ZHJvaDVjZzEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.K6K6XMGknZGb6xT1DXS1cdvTtQeLpIfFfD9OCggqt8I/image"
   ],
-  "features": null,
+  "features": {
+    "Segurança": [
+      "Estores",
+      "Vídeo-porteiro",
+      "Videovigilância"
+    ],
+    "Equipamentos": [
+      "Garagem",
+      "Ar condicionado",
+      "Terraço",
+      "Jardim"
+    ],
+    "Multimédia": [
+      "Aquecimento a gás",
+      "Internet",
+      "TV por cabo"
+    ]
+  },
   "estado": null,
   "area_util_m2": 306,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 2026,
+  "certificacao_energetica": "A",
+  "detail_fetched_at": "2026-12-07"
 }
