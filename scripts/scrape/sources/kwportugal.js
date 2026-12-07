@@ -3,37 +3,35 @@ import { createFetcher, sleepJittered } from "../lib/http.js";
 import { cutAtLanguageSwitch } from "../lib/languageGuard.js";
 
 const SOURCE_NAME = "KW Portugal";
-const SOURCE_URL = "https://kwportugal.pt";
-const API_BASE = "https://kwportugal.pt/api/portal";
+const SOURCE_URL = "https://www.kwportugal.pt";
+const GRAPHQL_URL = "https://api.web.soukwportugal.pt/graphql";
+// Static key embedded in the site's Next.js bundle — not session-bound;
+// confirmed reusable across requests without opening a browser (2026-12-07).
+const GRAPHQL_TOKEN = "DBKX5qHvzBgBNpJa2BhV3c8kbngjGFJttslVEpc88gD7D6Th1vF1D9nf8hMWy1OzB";
 const SITEMAP_INDEX_URL = "https://www.kwportugal.pt/sitemap-pt.xml";
 const USER_AGENT =
   "PlotNexusBot/0.1 (+https://plotnexus.github.io; personal aggregator project; contact via github.com/PlotNexus)";
 
-const DELAY_BETWEEN_QUERIES_MS = 2500;
+const PAGE_SIZE = 100;
+const DELAY_BETWEEN_PAGES_MS = 2500;
 const RETRY_BASE_DELAY_MS = 6000;
 const MAX_RETRIES = 4;
 
-// listProperties (the same call used for both the summary sweep and full
-// detail — see below) always caps its response at exactly 10 results no
-// matter how many ids are requested or what pagination-looking fields are
-// sent; empirically confirmed by requesting the same batch of ids multiple
-// times and by requesting 40+ ids at once. Fetching by explicit
-// `idProperties` batches of this size is the only way found to read the
-// full catalogue rather than always the same top-10-by-price set.
-const BATCH_SIZE = 10;
+// business_id values as returned by the GraphQL API
+const BUSINESS_VENDA = 1;        // "For sale"
+const BUSINESS_ARRENDAMENTO = 2; // "For rent"
 
-// There's no per-district search here either (same situation as Century
-// 21) — the id space itself is split into virtual buckets instead, each
-// responsible for every idProperty whose value falls in that bucket modulo
-// BUCKET_COUNT. The full id list (from the sitemap, see listAllPropertyUrls
-// below) is small enough to fetch once per shard invocation.
-const BUCKET_COUNT = 12;
-export const DISTRICTS_FULL = Array.from({ length: BUCKET_COUNT }, (_, i) => `bucket-${i}`);
+// property_type.name values as returned by the API with Accept-Language: pt-PT
+const RESIDENTIAL_TYPES_API = new Set(["Apartamento", "Moradia"]);
 
-// Residential-only scope, matching the other sources — excludes land,
-// stores, offices, whole buildings, etc. that also show up in the national
-// inventory.
-const RESIDENTIAL_TYPES = new Set(["Apartamento", "Moradia"]);
+// Two logical "districts": one full paginated scan per business type.
+// myShare(['venda', 'arrendamento']) with shardCount=4 assigns 'venda' to
+// shard 0 and 'arrendamento' to shard 1; shards 2–3 skip KW entirely.
+// A full scan of either type (~5 000–10 000 listings at PAGE_SIZE=100)
+// finishes in under 10 minutes, well within each shard's time budget.
+export const DISTRICTS_FULL = ["venda", "arrendamento"];
+
+export const DETAIL_FETCH_DELAY_MS = DELAY_BETWEEN_PAGES_MS;
 
 const fetchHtml = createFetcher({
   userAgent: USER_AGENT,
@@ -41,30 +39,31 @@ const fetchHtml = createFetcher({
   retryBaseDelayMs: RETRY_BASE_DELAY_MS,
 });
 
-async function postJson(url, body) {
-  const text = await fetchHtml(url, {
+async function graphqlQuery(query, variables = {}) {
+  const text = await fetchHtml(GRAPHQL_URL, {
     method: "POST",
-    headers: { "Content-Type": "application/json", Accept: "application/json" },
-    body: JSON.stringify(body),
+    headers: {
+      "Content-Type": "application/json",
+      Accept: "application/json",
+      Authorization: `Bearer ${GRAPHQL_TOKEN}`,
+    },
+    body: JSON.stringify({ query, variables }),
   });
-  return JSON.parse(text);
-}
-
-function bucketIndexOf(token) {
-  const match = /^bucket-(\d+)$/.exec(token);
-  return match ? Number(match[1]) : null;
+  const json = JSON.parse(text);
+  if (json.errors) {
+    throw new Error(`GraphQL: ${JSON.stringify(json.errors)}`);
+  }
+  return json.data;
 }
 
 function extractLocs(xml) {
   return Array.from(xml.matchAll(/<loc>([^<]+)<\/loc>/g), (m) => m[1]);
 }
 
-// The property list API never returns a listing's own page url (the field
-// is always null) — but the site's sitemap does, one <loc> per property,
-// with the idProperty as the last path segment. Building the real url from
-// this instead of reconstructing it from region/type names avoids having
-// to reproduce their exact accent-stripping/slugification rules, and
-// guarantees every link lands on a real, live page.
+// URL format changed in Dec 2026: was ".../<idProperty>" (single segment),
+// now ".../<idProperty>/<reference>" (e.g. /4/1196-5845). Using the sitemap
+// avoids having to replicate the site's exact accent-stripping/slugification
+// rules for the type/location path segments that precede those two segments.
 async function listAllPropertyUrls() {
   const indexXml = await fetchHtml(SITEMAP_INDEX_URL);
   const subSitemaps = extractLocs(indexXml).filter((url) => url.includes("/imoveis/sitemap/"));
@@ -73,65 +72,40 @@ async function listAllPropertyUrls() {
   for (const sitemapUrl of subSitemaps) {
     const xml = await fetchHtml(sitemapUrl);
     for (const loc of extractLocs(xml)) {
-      const match = /\/(\d+)$/.exec(loc);
+      // The new two-segment tail is /<numericId>/<reference> where reference
+      // may contain digits and dashes (e.g. "1196-5845" or "KWPT-039160").
+      const match = /\/(\d+)\/[^/\s]+$/.exec(loc);
       if (match) urlById.set(Number(match[1]), loc);
     }
   }
   return urlById;
 }
 
-function imageUrls(images) {
-  return (images || [])
-    .slice()
-    .sort((a, b) => (a.order ?? 0) - (b.order ?? 0))
-    .map((img) => img.url)
-    .filter(Boolean);
+function stripHtml(html) {
+  if (!html) return "";
+  return String(html)
+    .replace(/<br\s*\/?>/gi, "\n")
+    .replace(/<\/p>/gi, "\n")
+    .replace(/<\/li>/gi, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&amp;/g, "&")
+    .replace(/&lt;/g, "<")
+    .replace(/&gt;/g, ">")
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&nbsp;/g, " ")
+    .replace(/\n{3,}/g, "\n\n")
+    .trim();
 }
 
-function locationLabel(p) {
-  const parts = [p.locality, p.region3, p.region2, p.region1].filter(Boolean);
-  return [...new Set(parts)].join(", ");
-}
-
-function buildTitle(p, location) {
-  if (p.designation && p.designation.trim()) return p.designation.trim();
-  const typology = p.typology ? ` ${p.typology}` : "";
-  const verb = p.business === "Arrendamento" ? "para arrendar" : "para venda";
-  return `${p.type || "Imóvel"}${typology} ${verb}${location ? ` em ${location}` : ""}`;
-}
-
-// .NET's DateTime default ("never set") serialises as this fixed sentinel
-// rather than null — treated the same as missing.
-function parseFundDate(value) {
-  if (!value || value.startsWith("0001-01-01")) return null;
-  return value.slice(0, 10);
-}
-
-// KW's auto-generated listing footer embeds the franchise's international
-// English tagline as its own line inside an otherwise Portuguese paragraph
-// (financing details, then this, then a PT disclaimer sentence) — too short
-// and too embedded within genuine PT content for cutAtLanguageSwitch's
-// paragraph-level heuristic to catch without also discarding the real
-// Portuguese text around it. It's a fixed, known string, so it's simplest
-// to just strip it directly rather than widen the general-purpose guard.
+// KW's auto-generated listing footer — same string as before the API change.
 function stripKnownBoilerplate(text) {
   return text.replace(/^[ \t]*your partner for life\.?[ \t]*\n?/gim, "");
 }
 
-// Some agents separate a pasted-in translation from the original with a
-// run of divider characters, or an explicit language label ("ENGLISH:"),
-// glued directly onto the end of the previous sentence — no newline or
-// even a space at all ("...bem-estar.Aqui poderá...ENGLISH:Located on
-// Amparo..."), sometimes with literally zero newlines anywhere in the
-// whole field. Neither paragraph- nor line-level splitting can isolate
-// something like that as its own paragraph, so both patterns are searched
-// for directly and cut at wherever the earliest one appears — regardless
-// of surrounding whitespace — rather than relying on splitting at all.
-// "Português"/"portuguesa" is deliberately not in the label list: a PT
-// self-label at the very start would wrongly truncate the description to
-// nothing.
 const INLINE_DIVIDER = /[*\-_=~+#`…]{8,}/;
-const LANGUAGE_LABEL = /\b(english|ingl[eê]s|espa[nñ]ol|espanhol|fran[cç]ais|franc[eê]s|deutsch|alem[aã]o|italiano)\s*:/i;
+const LANGUAGE_LABEL =
+  /\b(english|ingl[eê]s|espa[nñ]ol|espanhol|fran[cç]ais|franc[eê]s|deutsch|alem[aã]o|italiano)\s*:/i;
 
 function truncateAtEarliestMarker(text) {
   const indices = [INLINE_DIVIDER, LANGUAGE_LABEL]
@@ -143,43 +117,52 @@ function truncateAtEarliestMarker(text) {
 function cleanDescription(raw) {
   if (!raw) return null;
   const stripped = stripKnownBoilerplate(truncateAtEarliestMarker(String(raw).trim()));
-  // Unlike RE/MAX/Century 21's HTML-derived text, KW's description field is
-  // free-typed plain text where agents don't reliably blank-line-separate
-  // paragraphs — including right at the PT/EN switch point when the same ad
-  // is pasted twice (sometimes glued to the previous paragraph by a single
-  // newline, sometimes with no divider at all). Cutting at single-newline
-  // granularity here catches that switch line-by-line instead of only
-  // between blank-line-separated blocks.
   return cutAtLanguageSwitch(stripped, { splitPattern: /\n/, joinSeparator: "\n" }) || null;
 }
 
-// listProperties actually returns full detail (photo gallery, description,
-// technical data) already, in the very same call used for the summary
-// sweep below — but storing all of that for the whole ~13 500-listing
-// catalogue in one run once blew data/listings.json past GitHub's 100MB
-// file-size limit and got the commit rejected outright. So, like every
-// other source here, only a lightweight summary is kept from the sweep;
-// full detail is deliberately re-fetched later, one id at a time, only for
-// the bounded per-run batch worker.js/index.js already enrich — the
-// redundant re-fetch costs a little, but it's what keeps the committed
-// file size growing gradually instead of all at once.
-function toSummary(p) {
-  if (!RESIDENTIAL_TYPES.has(p.type)) return null;
-  const location = locationLabel(p);
-  const listingUrl = p.__listingUrl;
+function locationLabel(p) {
+  const parts = [p.parish?.name, p.municipality?.name, p.district?.name].filter(Boolean);
+  return [...new Set(parts)].join(", ");
+}
+
+function buildTitle(p, location) {
+  if (p.title && p.title.trim()) return p.title.trim();
+  const rooms = p.number_of_rooms > 0 ? ` T${p.number_of_rooms}` : "";
+  const isRent = p.property_business?.id === BUSINESS_ARRENDAMENTO;
+  const verb = isRent ? "para arrendar" : "para venda";
+  const typePt = p.property_type?.name === "Moradia" ? "Moradia" : "Apartamento";
+  return `${typePt}${rooms} ${verb}${location ? ` em ${location}` : ""}`;
+}
+
+function sortedImages(images) {
+  return (images || [])
+    .slice()
+    .sort((a, b) => (a.display_order ?? 0) - (b.display_order ?? 0))
+    .map((img) => img.url)
+    .filter(Boolean);
+}
+
+function toSummary(p, listingUrl) {
+  if (!RESIDENTIAL_TYPES_API.has(p.property_type?.name)) return null;
   if (!listingUrl) return null;
+
+  const isRent = p.property_business?.id === BUSINESS_ARRENDAMENTO;
+  const location = locationLabel(p);
+  // For rent listings: rent_price is consistently null in the API; price
+  // holds the monthly value. For sale: price is the asking price.
+  const price = isRent ? (p.rent_price || p.price) : p.price;
 
   return normalizeListing({
     id: idFromUrl(listingUrl, "kwportugal"),
     title: buildTitle(p, location),
-    type: p.business === "Arrendamento" ? "arrendamento" : "venda",
-    price: p.price ?? null,
+    type: isRent ? "arrendamento" : "venda",
+    price: price ?? null,
     location,
-    bedrooms: p.rooms ?? null,
-    bathrooms: p.bathrooms ?? null,
-    area_m2: p.livingArea || p.totalArea || null,
-    image: imageUrls(p.images)[0] || null,
-    geo: p.latitude != null && p.longitude != null ? { lat: p.latitude, lng: p.longitude } : null,
+    bedrooms: p.number_of_rooms ?? null,
+    bathrooms: p.number_of_bathrooms ?? null,
+    area_m2: p.total_area || p.land_area || null,
+    image: p.default_image_url || null,
+    geo: null,
     sourceName: SOURCE_NAME,
     sourceUrl: SOURCE_URL,
     listingUrl,
@@ -187,78 +170,130 @@ function toSummary(p) {
 }
 
 function toDetail(p) {
+  const rawDesc = stripHtml(p.description);
   return {
-    images: imageUrls(p.images),
-    description: cleanDescription(p.description),
+    images: sortedImages(p.images),
+    description: cleanDescription(rawDesc),
     features: {},
-    estado: p.state || null,
-    area_util_m2: p.livingArea || null,
-    area_bruta_m2: p.totalArea || null,
-    ano_construcao: p.constructionYear || null,
-    certificacao_energetica: p.energyClass || null,
-    bathrooms: p.bathrooms ?? null,
-    geo: p.latitude != null && p.longitude != null ? { lat: p.latitude, lng: p.longitude } : null,
-    published_at: parseFundDate(p.fundDate),
+    area_util_m2: p.total_area || null,
+    area_bruta_m2: p.total_area || null,
+    ano_construcao: null,
+    certificacao_energetica: p.energy_class_name || null,
+    bathrooms: p.number_of_bathrooms ?? null,
+    geo: null,
+    published_at: p.created_at ? String(p.created_at).slice(0, 10) : null,
   };
 }
 
-async function fetchBatch(ids) {
-  const results = await postJson(`${API_BASE}/listProperties`, { idProperties: ids });
-  return Array.isArray(results) ? results : [];
-}
+const LISTING_QUERY = `
+  query PropertiesPaginated($businessId: [Int]!, $limit: Int!, $cursor: String) {
+    propertiesPaginated(business_id: $businessId, limit: $limit, cursor: $cursor) {
+      data {
+        id
+        reference
+        title
+        price
+        rent_price
+        total_area
+        land_area
+        number_of_rooms
+        number_of_bathrooms
+        default_image_url
+        property_business { id name }
+        property_type { id name }
+        district { name }
+        municipality { name }
+        parish { name }
+      }
+      next_cursor
+    }
+  }
+`;
 
-function idPropertyFromUrl(listingUrl) {
-  const match = /\/(\d+)$/.exec(listingUrl);
+const DETAIL_QUERY = `
+  query PropertyDetail($id: Int!) {
+    property(id: $id) {
+      id
+      description
+      total_area
+      land_area
+      number_of_rooms
+      number_of_bathrooms
+      energy_class_name
+      created_at
+      images { url display_order }
+    }
+  }
+`;
+
+function idFromListingUrl(listingUrl) {
+  // Handle both old format ".../<id>" and new format ".../<id>/<reference>"
+  const match = /\/(\d+)(?:\/[^/]+)?$/.exec(listingUrl);
   return match ? Number(match[1]) : null;
 }
 
 export async function fetchListingDetail(listingUrl) {
-  const id = idPropertyFromUrl(listingUrl);
-  if (id == null) throw new Error(`${listingUrl}: não foi possível extrair o idProperty do url`);
-  const [property] = await fetchBatch([id]);
-  if (!property) throw new Error(`${listingUrl}: listProperties não devolveu o imóvel ${id}`);
-  return toDetail(property);
+  const id = idFromListingUrl(listingUrl);
+  if (id == null) throw new Error(`${listingUrl}: não foi possível extrair o id do url`);
+  const data = await graphqlQuery(DETAIL_QUERY, { id });
+  if (!data.property) throw new Error(`${listingUrl}: propriedade ${id} não encontrada na API GraphQL`);
+  return toDetail(data.property);
 }
 
-export const DETAIL_FETCH_DELAY_MS = DELAY_BETWEEN_QUERIES_MS;
-
-async function scrapeBucket(bucketIndex, urlById, maxListings) {
-  const ids = [...urlById.keys()].filter((id) => id % BUCKET_COUNT === bucketIndex).slice(0, maxListings);
-
+async function scrapeBusinessType(businessId, urlById, maxListings) {
+  const typeName = businessId === BUSINESS_ARRENDAMENTO ? "arrendamento" : "venda";
   const listings = [];
-  for (let i = 0; i < ids.length; i += BATCH_SIZE) {
-    const batchIds = ids.slice(i, i + BATCH_SIZE);
-    let properties;
+  let cursor = null;
+  let pageNum = 0;
+
+  while (listings.length < maxListings) {
+    let pageData;
     try {
-      properties = await fetchBatch(batchIds);
+      const data = await graphqlQuery(LISTING_QUERY, {
+        businessId: [businessId],
+        limit: PAGE_SIZE,
+        cursor,
+      });
+      pageData = data.propertiesPaginated;
     } catch (err) {
-      console.error(`[kwportugal] falhou bucket ${bucketIndex}, lote ${i / BATCH_SIZE}: ${err.message}`);
-      continue;
+      console.error(`[kwportugal] falhou ${typeName} página ${pageNum}: ${err.message}`);
+      break;
     }
-    for (const p of properties) {
-      p.__listingUrl = urlById.get(p.idProperty);
-      const item = toSummary(p);
+
+    const items = pageData.data || [];
+    for (const p of items) {
+      if (listings.length >= maxListings) break;
+      const listingUrl = urlById.get(p.id);
+      const item = toSummary(p, listingUrl);
       if (item) listings.push(item);
     }
-    if (i + BATCH_SIZE < ids.length) await sleepJittered(DELAY_BETWEEN_QUERIES_MS);
+
+    pageNum++;
+    const nextCursor = pageData.next_cursor;
+    if (!nextCursor || items.length === 0) break;
+    cursor = nextCursor;
+
+    if (listings.length < maxListings) await sleepJittered(DELAY_BETWEEN_PAGES_MS);
   }
-  console.log(`[kwportugal] bucket ${bucketIndex} -> ${listings.length} anúncios (de ${ids.length} ids)`);
+
+  console.log(`[kwportugal] ${typeName}: ${listings.length} anúncios (${pageNum} páginas)`);
   return listings;
 }
 
 export async function scrapeKWPortugal({ maxListingsPerQuery = 5000, districts } = {}) {
-  const resolvedBuckets = districts || (process.env.SCRAPE_DISTRICTS ? process.env.SCRAPE_DISTRICTS.split(",") : DISTRICTS_FULL);
-  const bucketIndices = resolvedBuckets.map(bucketIndexOf).filter((i) => i != null);
-  if (bucketIndices.length === 0) return [];
+  const resolvedDistricts =
+    districts ||
+    (process.env.SCRAPE_DISTRICTS ? process.env.SCRAPE_DISTRICTS.split(",") : DISTRICTS_FULL);
 
   const urlById = await listAllPropertyUrls();
   console.log(`[kwportugal] sitemap: ${urlById.size} imóveis no total`);
 
   const all = [];
-  for (const [i, bucketIndex] of bucketIndices.entries()) {
-    const items = await scrapeBucket(bucketIndex, urlById, maxListingsPerQuery);
+  for (const [i, district] of resolvedDistricts.entries()) {
+    const businessId = district === "arrendamento" ? BUSINESS_ARRENDAMENTO : BUSINESS_VENDA;
+    const items = await scrapeBusinessType(businessId, urlById, maxListingsPerQuery);
     all.push(...items);
-    if (i < bucketIndices.length - 1) await sleepJittered(DELAY_BETWEEN_QUERIES_MS);
+    if (i < resolvedDistricts.length - 1) await sleepJittered(DELAY_BETWEEN_PAGES_MS);
   }
 
   const seen = new Set();
