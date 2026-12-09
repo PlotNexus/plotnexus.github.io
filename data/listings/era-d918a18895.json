@@ -10,14 +10,17 @@
   "area_m2": 100,
   "image": null,
   "description": null,
-  "geo": null,
+  "geo": {
+    "lat": 41.1803171,
+    "lng": -8.6737664
+  },
   "source": {
     "name": "ERA",
     "url": "https://www.era.pt"
   },
   "listing_url": "https://www.era.pt/imovel/apartamento-t3-matosinhos-matosinhos-e-leca-da-palmeira-372260336",
   "published_at": "2026-12-05",
-  "last_seen_at": "2026-12-05",
+  "last_seen_at": "2026-12-09",
   "images": [],
   "features": null,
   "estado": null,
