@@ -1,6 +1,6 @@
 {
   "id": "century21-57cb080298",
-  "title": "T3 como novo em Beja no centro da cidade -  QUINTAL - 3 Lugares de garagem",
+  "title": "T3 como novo em Beja no centro da cidade -  QUINTAL - 3 Lugares de garagem - Elevador",
   "type": "venda",
   "price": 600000,
   "currency": "EUR",
@@ -9,7 +9,7 @@
   "bathrooms": 3,
   "area_m2": 245.37,
   "image": "https://images.century21.pt/a920f523-3be6-4523-a059-ee0a1ee210d9/Recantorusticoacolhedor.png",
-  "description": "$25",
+  "description": "$22",
   "geo": {
     "lat": 38.0139469,
     "lng": -7.8665939
@@ -43,11 +43,19 @@
     "https://images.century21.pt/ab670aec-c244-4d67-88d6-a4d22f81bc0c/QuartoModernocomDecoracaoElegante.png",
     "https://images.century21.pt/c84df948-669e-4aaf-803e-3a28df52e74d/Casadebanhomodernacomarmarioslaranja.png"
   ],
-  "features": {},
+  "features": {
+    "Características": [
+      "Ar condicionado",
+      "Elevador",
+      "Garagem",
+      "Lavandaria",
+      "Iluminação embutida"
+    ]
+  },
   "estado": null,
   "area_util_m2": 245.37,
   "area_bruta_m2": 305.94,
   "ano_construcao": 2006,
-  "certificacao_energetica": "B",
+  "certificacao_energetica": "IN_PROCESS",
   "detail_fetched_at": "2026-12-10"
 }
