@@ -8,24 +8,45 @@
   "bedrooms": 3,
   "bathrooms": 4,
   "area_m2": null,
-  "image": "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85485&foto=1740055&f=1",
-  "description": null,
-  "geo": null,
+  "image": "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85485&foto=1740055&f=1",
+  "description": "Entre Belém e o Restelo, surge o NAMAR, um empreendimento exclusivo que reflete a elegância e a visão do arquiteto Aires Mateus. Com apenas três frações de tipologias T3, T4 Duplex e Penthouse T3, este projeto destaca-se pela arquitetura minimalista e contemporânea, onde o branco e o vidro se unem em perfeita harmonia. A principal assinatura do NAMAR é a integração entre luz, espaço e privacidade, coroada por piscinas suspensas individuais com vista sobre o Rio Tejo – um verdadeiro símbolo de sofisticação em Lisboa.\nCom apartamentos entre 220 m² e 375 m², o NAMAR oferece três tipologias distintas: Garden House T3 com jardim privativo de 135 m², T4 Duplex com 155 m² de área exterior e Penthouse T3 com 150 m² de espaços exteriores. Todas as frações possuem piscina privada, amplas varandas e dois lugares de estacionamento em cave. O edifício, de arquitetura intemporal, combina materiais nobres, como pedra branca e madeira natural, criando uma atmosfera luminosa e acolhedora.\nOs interiores são pautados por enormes janelas panorâmicas que permitem a entrada de luz natural e uma relação fluida com o exterior. A conceção privilegia a transparência e o conforto, refletindo o conceito de “mares de luz” que inspira o projeto. Os espaços exteriores, com vistas deslumbrantes sobre o Tejo e o horizonte de Lisboa, oferecem um ambiente de serenidade e exclusividade.\nA localização é outro dos trunfos do NAMAR: está a poucos minutos de serviços essenciais, escolas internacionais, restaurantes e zonas comerciais. O acesso às principais vias rodoviárias, como a A5, CRIL e Marginal, é rápido e prático, bem como a ligação ao centro de Lisboa e ao aeroporto. \nInserido num dos bairros mais emblemáticos e nobres de Lisboa, o NAMAR ergue-se sobre o Restelo, com vistas privilegiadas para monumentos como a Torre de Belém, o Mosteiro dos Jerónimos, o Palácio de Belém, o MAAT e o Centro Cultural de Belém. Um cenário onde arte, história e modernidade se unem, transformando cada dia num convite à contemplação e ao privilégio de viver Lisboa na sua essência mais luminosa.",
+  "geo": {
+    "lat": 38.6976537,
+    "lng": -9.2045445
+  },
   "source": {
     "name": "Sotheby's International Realty",
     "url": "https://www.sothebysrealtypt.com"
   },
   "listing_url": "https://www.sothebysrealtypt.com/imoveis/ultimo-pisopenthouse-belem-lisboa_pt_85485",
-  "published_at": "2026-12-10",
-  "last_seen_at": "2026-12-13",
+  "published_at": "2026-12-18",
+  "last_seen_at": "2026-12-18",
   "images": [
-    "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85485&foto=1740055&f=1"
+    "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85485&foto=1740055&f=1"
   ],
-  "features": null,
+  "features": {
+    "Água": [
+      "Companhia"
+    ],
+    "Edifício": [
+      "Tipo empreendimento (Habitação)",
+      "Isolamento (Acústico, Térmico)",
+      "Equipamento (Video-Porteiro)"
+    ],
+    "Vistas": [
+      "Cidade",
+      "Panorâmicas"
+    ],
+    "Zona": [
+      "Acessos (Bons)",
+      "Centralidade (Centro da Cidade)",
+      "Proximidade (Bancos, Escolas, Farmácia, Hospital, Jardins, Jardins Infância, Padaria, Serviços Públicos, Supermercado)"
+    ]
+  },
   "estado": null,
-  "area_util_m2": null,
+  "area_util_m2": 253,
   "area_bruta_m2": null,
   "ano_construcao": null,
   "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "detail_fetched_at": "2026-12-18"
 }

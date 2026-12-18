@@ -5,27 +5,30 @@
   "price": 1700000,
   "currency": "EUR",
   "location": "Moradia Geminada, Amoreira, Cascais",
-  "bedrooms": 3,
+  "bedrooms": 4,
   "bathrooms": 4,
   "area_m2": 327,
-  "image": "https://mediaf6.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85427&foto=1740026&f=1",
-  "description": null,
-  "geo": null,
+  "image": "https://mediaf6.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85427&foto=1740026&f=1",
+  "description": "Apresentamos uma distinta moradia T4+1, localizada na prestigiada zona da Amoreira, em Cascais, próxima do Monte Estoril, oferecendo um estilo de vida único e tranquilo. Esta propriedade, construída em 2007, apresenta uma arquitetura tradicional complementada por materiais de qualidade, em excelente estado de conservação. A moradia está estrategicamente posicionada numa rua sem saída, assegurando tranquilidade e exclusividade. Dispõe de três pisos bem distribuídos: na cave, encontramos uma ampla garagem individual com capacidade para dois carros, uma arrecadação e uma lavandaria; o piso térreo abriga elegantes salas de estar com lareira e sala de jantar, um funcional escritório, um lavabo e uma cozinha moderna com área de serviço adjacente, que poderá ser utilizada como lavandaria, promovendo fluidez entre os espaços. No piso superior, quatro quartos espaçosos proporcionam conforto, sendo dois deles em suíte e os outros dois servidos por uma casa de banho completa. A propriedade beneficia de uma orientação solar nascente-sul, conferindo uma luminosidade natural abundante, potenciada pelas suas amplas portadas na área social, que se abrem para varandas na fachada lateral. Todas as divisões possuem estores elétricos e aquecimento central. O espaço exterior oferece um jardim com relva, uma área de barbecue, e uma piscina. Esta é uma oportunidade para quem valoriza a combinação de um ambiente calmo com a robustez de uma construção sólida e intemporal, unindo conforto, segurança e bem estar. Não hesite em entrar em contacto connosco e venha conhecer esta propriedade.",
+  "geo": {
+    "lat": 38.7147613,
+    "lng": -9.4105485
+  },
   "source": {
     "name": "Sotheby's International Realty",
     "url": "https://www.sothebysrealtypt.com"
   },
   "listing_url": "https://www.sothebysrealtypt.com/imoveis/moradia-geminada-amoreira-cascais_pt_85427",
-  "published_at": "2026-12-10",
-  "last_seen_at": "2026-12-13",
+  "published_at": "2026-12-18",
+  "last_seen_at": "2026-12-18",
   "images": [
-    "https://mediaf6.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85427&foto=1740026&f=1"
+    "https://mediaf6.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85427&foto=1740026&f=1"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
-  "area_util_m2": 327,
-  "area_bruta_m2": null,
+  "area_util_m2": 205,
+  "area_bruta_m2": 327,
   "ano_construcao": null,
   "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "detail_fetched_at": "2026-12-18"
 }

@@ -8,24 +8,53 @@
   "bedrooms": 1,
   "bathrooms": 1,
   "area_m2": null,
-  "image": "https://mediaf4.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85308&foto=1738634&f=1",
-  "description": null,
-  "geo": null,
+  "image": "https://mediaf4.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85308&foto=1738634&f=1",
+  "description": "Excelente apartamento T1, novo e a estrear, inserido no exclusivo condomínio privado Green Plaza, em Carcavelos, na linha de Cascais.\n\nCom 69,10 metros quadrados de área bruta privativa e 106,31 metros quadrados de área bruta de construção, este apartamento distingue-se pela sua arquitetura contemporânea, pela qualidade dos acabamentos e pela funcionalidade dos espaços interiores. Dispõe de uma agradável varanda com 10,59 metros quadrados, um lugar de estacionamento em garagem e uma arrecadação.\n\nComposto por apenas 39 apartamentos, o Green Plaza foi concebido para proporcionar conforto, segurança e privacidade aos seus residentes, privilegiando a qualidade de vida. O condomínio disponibiliza um jardim, piscina exterior e uma sala multiusos totalmente equipada, criando espaços de lazer e convívio complementares à área residencial.\n\nBeneficia de uma localização privilegiada em Carcavelos, uma zona reconhecida pelas suas praias, pela proximidade a prestigiados estabelecimentos de ensino, como a Nova School of Business &amp; Economics, e a espaços verdes de referência, como a Quinta da Alagoa.\n\nA envolvente oferece uma ampla variedade de comércio, serviços, restauração e atividades desportivas ao ar livre, permitindo usufruir de um estilo de vida que combina a proximidade ao mar com a conveniência urbana.\n\nUma excelente oportunidade de arrendamento para quem procura um apartamento contemporâneo, a estrear, num condomínio privado de elevada qualidade, numa das localizações mais atrativas da linha de Cascais.",
+  "geo": {
+    "lat": 38.6933352,
+    "lng": -9.3359244
+  },
   "source": {
     "name": "Sotheby's International Realty",
     "url": "https://www.sothebysrealtypt.com"
   },
   "listing_url": "https://www.sothebysrealtypt.com/imoveis/apartamento-carcavelos-centro-cascais_pt_85308",
-  "published_at": "2026-12-07",
-  "last_seen_at": "2026-12-13",
+  "published_at": "2026-12-18",
+  "last_seen_at": "2026-12-18",
   "images": [
-    "https://mediaf4.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85308&foto=1738634&f=1"
+    "https://mediaf4.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85308&foto=1738634&f=1"
   ],
-  "features": null,
+  "features": {
+    "Geral": [
+      "Nº Frentes: 2"
+    ],
+    "Caixilharia": [
+      "Aluminio",
+      "Dupla",
+      "Estores (Eléctricos)"
+    ],
+    "Climatização": [
+      "Ar Condicionado (Completo)"
+    ],
+    "Edifício": [
+      "Tipo empreendimento (Cond. Fechado)",
+      "Equipamento (Jardins, Video-Porteiro)",
+      "Piscina (Exterior)"
+    ],
+    "Exposição Solar": [
+      "Norte",
+      "Poente"
+    ],
+    "Garagem": [
+      "Área (m2): 14.68; Eletricidade",
+      "Portão Automático",
+      "Local (Cave)"
+    ]
+  },
   "estado": null,
-  "area_util_m2": null,
+  "area_util_m2": 1,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "A",
+  "detail_fetched_at": "2026-12-18"
 }

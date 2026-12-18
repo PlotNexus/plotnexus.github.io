@@ -8,24 +8,66 @@
   "bedrooms": 3,
   "bathrooms": 3,
   "area_m2": 9,
-  "image": "https://mediaf7.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=83416&foto=1739367&f=1",
-  "description": null,
-  "geo": null,
+  "image": "https://mediaf7.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=83416&foto=1739367&f=1",
+  "description": "Moradia geminada com três quartos, com 135 metros quadrados de área bruta privativa, em Lavra, numa zona residencial de elevada tranquilidade, a poucos minutos das praias e com uma excelente proximidade a comércio, serviços e principais acessibilidades.\nTotalmente renovada e atualmente em fase final de acabamentos, esta moradia apresenta uma combinação harmoniosa entre conforto contemporâneo, funcionalidade e materiais de qualidade, proporcionando um ambiente sofisticado e acolhedor.\nDistribuída por dois pisos e beneficiando de três frentes, distingue-se pela excelente luminosidade natural e pela organização equilibrada dos espaços. A privacidade e distribuição natural do layout permite uma distinção perfeita da zona social e privada, sendo que, no piso da entrada está instalada toda a zona social, composta pela sala comum, cozinha e casa de banho social, e no primeiro piso a zona privada composta pela suite e pelos dois quartos apoiados por uma casa de banho completa.\nO pavimento em lamparquet acrescenta elegância e carácter aos interiores, enquanto a cozinha, totalmente equipada, alia design e funcionalidade.\nA moradia dispõe ainda de pré-instalação de ar condicionado e garagem privativa para uma viatura, assegurando comodidade e conforto no quotidiano.\nA localização oferece uma envolvente particularmente conveniente, com supermercados, comércio tradicional, farmácias, escolas, serviços e espaços de restauração nas proximidades. A curta distância das praias de Lavra e com bons acessos a Matosinhos, Porto e Aeroporto, permite conciliar a tranquilidade de uma zona residencial com a proximidade aos principais centros urbanos.\nUma casa que conjuga uma renovação integral, conforto e uma localização privilegiada, ideal para quem procura viver com qualidade, perto do mar e de todas as comodidades do dia a dia.",
+  "geo": {
+    "lat": 41.2244671,
+    "lng": -8.6981839
+  },
   "source": {
     "name": "Sotheby's International Realty",
     "url": "https://www.sothebysrealtypt.com"
   },
   "listing_url": "https://www.sothebysrealtypt.com/imoveis/moradia-geminada-lavra-agudela-matosinhos_pt_83416",
-  "published_at": "2026-12-09",
-  "last_seen_at": "2026-12-13",
+  "published_at": "2026-12-18",
+  "last_seen_at": "2026-12-18",
   "images": [
-    "https://mediaf7.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=83416&foto=1739367&f=1"
+    "https://mediaf7.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=83416&foto=1739367&f=1"
   ],
-  "features": null,
+  "features": {
+    "Geral": [
+      "Nº Frentes: 3; Nº Pisos: 2"
+    ],
+    "Água": [
+      "Companhia"
+    ],
+    "Caixilharia": [
+      "Aluminio",
+      "Vidro Duplo",
+      "Estores (Eléctricos)"
+    ],
+    "Climatização": [
+      "Ar Condicionado (Pré-Instalação)"
+    ],
+    "Edifício": [
+      "Tipo empreendimento (Habitação)",
+      "Revestimento Exterior (Pintado)"
+    ],
+    "Exposição Solar": [
+      "Norte",
+      "Poente",
+      "Sul"
+    ],
+    "Garagem": [
+      "Área (m2): 34; Eletricidade",
+      "Luz",
+      "Portão Automático"
+    ],
+    "Vistas": [
+      "Campo",
+      "Jardins",
+      "Pastagens"
+    ],
+    "Zona": [
+      "Acessos (Aeroporto, Auto-Estrada, Bons, Transportes Púb.)",
+      "Centralidade (Rural)",
+      "Proximidade (Bancos, Clínica, Escolas, Farmácia, Padaria, Praias, Supermercado)"
+    ]
+  },
   "estado": null,
   "area_util_m2": 9,
-  "area_bruta_m2": null,
+  "area_bruta_m2": 9,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "B-",
+  "detail_fetched_at": "2026-12-18"
 }

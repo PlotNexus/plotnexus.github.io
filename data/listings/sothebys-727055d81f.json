@@ -8,24 +8,60 @@
   "bedrooms": 4,
   "bathrooms": 4,
   "area_m2": 372,
-  "image": "https://mediaf2.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=83617&foto=1700032&f=1",
-  "description": null,
-  "geo": null,
+  "image": "https://mediaf2.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=83617&foto=1700032&f=1",
+  "description": "Inspiradora moradia isolada localizada nas Antas, com 342 metros quadrados, inserida em terreno com 350 metros quadrados. É composta por quatro quartos, um dos quais em suite. É distribuída por três pisos, com um escritório no piso de entrada, sala de estar com salamandra, sala de jantar com varanda e acesso direto à área exterior, cozinha equipada e uma casa de banho social.\nO piso superior dispõe de uma suite com 21 metros quadrados e varanda, dois quartos apoiados por uma casa de banho completa e uma outra divisão com oito metros quadrados, como apoio aos quartos.\nA cave dispõe de uma ampla sala com 33 metros quadrados, um quarto com casa de banho completa, e lavandaria e acesso direto à área exterior. \nDispõe de área exterior com zona para refeições e churrasco, e garagem individual para um carro.\nLocalizada em zona residencial, muito bem servida de comércio, supermercados e serviços como farmácias, clínicas, polícia, bancos, entre outros. O Shopping Alameda, o Estádio do Dragão, o Parque de São Roque e a Praça Francisco Sá Carneiro encontram-se na vizinhança. Está apoiada por uma boa rede de transportes públicos, com autocarros e estação de metro a 500 metros, e acesso à VCI a dois minutos, permitindo a rápida e fácil deslocação para outros pontos da cidade, ou para Vila Nova de Gaia através da ponte do Freixo. Proximidade a escolas e colégios de referência, à Escola Artística Soares dos Reis, à Escola Secundária Aurélia de Sousa, o Externato das Escravas do Sagrado Coração de Jesus e o Colégio da Paz. Encontra-se ainda próxima de zonas verdes como a Quinta do Covelo e o Parque Oriental da Cidade do Porto.",
+  "geo": {
+    "lat": 41.16901,
+    "lng": -8.593116
+  },
   "source": {
     "name": "Sotheby's International Realty",
     "url": "https://www.sothebysrealtypt.com"
   },
   "listing_url": "https://www.sothebysrealtypt.com/imoveis/moradia-isolada-antas-porto_pt_83617",
-  "published_at": "2026-12-11",
-  "last_seen_at": "2026-12-13",
+  "published_at": "2026-12-18",
+  "last_seen_at": "2026-12-18",
   "images": [
-    "https://mediaf2.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=83617&foto=1700032&f=1"
+    "https://mediaf2.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=83617&foto=1700032&f=1"
   ],
-  "features": null,
+  "features": {
+    "Geral": [
+      "Cave",
+      "Nº Frentes: 4; Nº Pisos: 3"
+    ],
+    "Caixilharia": [
+      "Aluminio",
+      "Portadas",
+      "Vidro Duplo"
+    ],
+    "Climatização": [
+      "Cilindro Eléctrico"
+    ],
+    "Edifício": [
+      "Tipo empreendimento (Habitação)"
+    ],
+    "Exposição Solar": [
+      "Nascente",
+      "Norte",
+      "Poente",
+      "Sul"
+    ],
+    "Garagem": [
+      "Local (Exterior)"
+    ],
+    "Vistas": [
+      "Jardins"
+    ],
+    "Zona": [
+      "Acessos (Aeroporto, Auto-Estrada, Metro)",
+      "Centralidade (Centro da Cidade)",
+      "Proximidade (Bancos, Centros Comerciais, Clínica, Escolas, Farmácia, Ginásio, Hospital, Jardins, Jardins Infância, Padaria, Polícia, Praias, Serviços Públicos, Supermercado)"
+    ]
+  },
   "estado": null,
-  "area_util_m2": 372,
-  "area_bruta_m2": null,
+  "area_util_m2": 342,
+  "area_bruta_m2": 372,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-18"
 }

@@ -8,24 +8,58 @@
   "bedrooms": null,
   "bathrooms": 1,
   "area_m2": null,
-  "image": "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85311&foto=1740205&f=1",
-  "description": null,
-  "geo": null,
+  "image": "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85311&foto=1740205&f=1",
+  "description": "Este elegante apartamento, totalmente renovado, situa-se na emblemática Rua do Almada, no coração da Baixa do Porto, e distingue-se pela combinação harmoniosa entre conforto, funcionalidade e design contemporâneo.\n\nCom uma área útil de 48,4 m², apresenta um ambiente moderno e acolhedor, com mobiliário cuidadosamente selecionado e totalmente equipado, pronto a habitar. A disposição dos espaços integra uma confortável zona social, um quarto acolhedor, uma casa de banho contemporânea e uma agradável varanda, ideal para desfrutar de momentos de tranquilidade em pleno ambiente urbano.\n\nConstruído em 2019, o apartamento reúne as comodidades da construção contemporânea e beneficia de uma localização de excelência, a poucos passos de uma vasta oferta de comércio, restaurantes, serviços e dos principais pontos de interesse da cidade.\n\nA existência de licença de Alojamento Local acrescenta uma dimensão de investimento particularmente interessante, tornando esta propriedade uma opção atrativa tanto para exploração turística como para utilização própria.\n\nUma oportunidade de adquirir um apartamento distinto numa das localizações mais procuradas do Porto, onde a autenticidade da cidade se encontra com o conforto da vida contemporânea.",
+  "geo": {
+    "lat": 41.1468846,
+    "lng": -8.6123751
+  },
   "source": {
     "name": "Sotheby's International Realty",
     "url": "https://www.sothebysrealtypt.com"
   },
   "listing_url": "https://www.sothebysrealtypt.com/imoveis/loft-baixa-porto_pt_85311",
-  "published_at": "2026-12-10",
-  "last_seen_at": "2026-12-13",
+  "published_at": "2026-12-18",
+  "last_seen_at": "2026-12-18",
   "images": [
-    "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=2&checkMax=1&imovel=85311&foto=1740205&f=1"
+    "https://mediaf5.sothebysrealtypt.com//ImageResizeHandler.ashx?tipo=7&checkMax=1&imovel=85311&foto=1740205&f=1"
   ],
-  "features": null,
+  "features": {
+    "Geral": [
+      "Nº Frentes: 1"
+    ],
+    "Água": [
+      "Companhia"
+    ],
+    "Caixilharia": [
+      "Madeira"
+    ],
+    "Climatização": [
+      "Cilindro Eléctrico"
+    ],
+    "Edifício": [
+      "Tipo empreendimento (Habitação)",
+      "Isolamento (Acústico, Térmico)",
+      "Revestimento Exterior (Granito)",
+      "Tecto (Falso Pladur)",
+      "Equipamento (Video-Porteiro)"
+    ],
+    "Exposição Solar": [
+      "Nascente"
+    ],
+    "Vistas": [
+      "Cidade"
+    ],
+    "Zona": [
+      "Acessos (Aeroporto, Auto-Estrada, Bons, Comboio, Metro, Transportes Púb.)",
+      "Centralidade (Centro da Cidade)",
+      "Proximidade (Bancos, Bombeiros, Centros Comerciais, Clínica, Escolas, Farmácia, Ginásio, Hospital, Jardins, Jardins Infância, Padaria, Polícia, Serviços Públicos, Supermercado)"
+    ]
+  },
   "estado": null,
-  "area_util_m2": null,
+  "area_util_m2": 25,
   "area_bruta_m2": null,
   "ano_construcao": null,
   "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "detail_fetched_at": "2026-12-18"
 }
