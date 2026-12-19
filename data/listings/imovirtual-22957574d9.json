@@ -6,26 +6,41 @@
   "currency": "EUR",
   "location": "Coimbra (Sé Nova, Santa Cruz, Almedina e São Bartolomeu), Coimbra",
   "bedrooms": 0,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 40,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJjMDI2YTQyZHRwejItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uZm3y3rDn12PJJyRfXK1WbEXTteU6PrnO2enr65K4dY/image",
-  "description": null,
-  "geo": null,
+  "description": "Estúdio em Rua Ilha, Coimbra.\nDisponível a partir de 19/12/2026.\nEstadia mínima: 1 mês.\nCaução: 150 €.\nDespesas incluídas.\nReferência Spacest: 100786\n\nStudio in Rua Ilha, Coimbra.\nAvailable from 19/12/2026.\nMinimum stay: 1 month.\nDeposit: 150 €.\nBills included.\nSpacest reference: 100786\n\nStudio for rent in Coimbra.\n\nCleaning service is included one a week.\n\nThe apartment consists of\n7 bedrooms with private bathrooms \n2 rooms share the same private bathroom;\n--> 1 studio\n\n--\n\nStudio em Coimbra.\n\nServiço de Limpeza semanal incluido.\n\nO apartamento é composto por:\n7 quartos com Wc privado \n2 quartos partilham internamente o mesmo Wc em privado;\n--> 1 studio",
+  "geo": {
+    "lat": 40.2083,
+    "lng": -8.42754
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/studio-for-rent-in-coimbra-ID1jnEu",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-18",
+  "published_at": "2026-12-16",
+  "last_seen_at": "2026-12-19",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJjMDI2YTQyZHRwejItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uZm3y3rDn12PJJyRfXK1WbEXTteU6PrnO2enr65K4dY/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJjMDI2YTQyZHRwejItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.uZm3y3rDn12PJJyRfXK1WbEXTteU6PrnO2enr65K4dY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFoOXFlZTE4aGEyMjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.dkASoC_v9J6R_nYA2Hf-41sdpyRq-0uNBYMi_7cGv9U/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InN2b2FnMDVicDZoaDItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.BCQaSwGPk0Lsb4Q1lMNY5LgaCcHFgVpvmx3J0MXuDDQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZ1bWFxY3ZjcmVjYzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.e0pnhzIMFY_FRslzPLoBBjR9U_R_EXGs0uIhRJv8RaM/image"
   ],
-  "features": null,
+  "features": {
+    "Equipamento": [
+      "Mobilado",
+      "Forno",
+      "Frigorífico"
+    ],
+    "Multimédia": [
+      "Internet"
+    ]
+  },
   "estado": null,
   "area_util_m2": 40,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-19"
 }

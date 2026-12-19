@@ -9,7 +9,7 @@
   "bathrooms": 1,
   "area_m2": 69,
   "image": "https://images.century21.pt/8ede4ecf-2e58-4f70-a4d3-ff1cf7023a7f/hall.JPG",
-  "description": null,
+  "description": "$1f",
   "geo": {
     "lat": 38.6152168,
     "lng": -9.1140466
@@ -19,16 +19,47 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/0739-04735",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-18",
+  "published_at": "2026-12-19",
+  "last_seen_at": "2026-12-19",
   "images": [
-    "https://images.century21.pt/8ede4ecf-2e58-4f70-a4d3-ff1cf7023a7f/hall.JPG"
+    "https://images.century21.pt/8ede4ecf-2e58-4f70-a4d3-ff1cf7023a7f/hall.JPG",
+    "https://images.century21.pt/f11a1b3c-0653-48f7-965d-2b2ed39672c8/hall-2.JPG",
+    "https://images.century21.pt/a7404b03-bd8f-4b3f-a36b-5208d284ffeb/quarto-3.JPG",
+    "https://images.century21.pt/5598fbca-a402-4d03-bcf5-7a850f5a03ae/quarto-5.JPG",
+    "https://images.century21.pt/cedb2568-dfc9-4eda-bf93-6c321d62417a/wc-1.JPG",
+    "https://images.century21.pt/c8095321-20ae-4f76-9a98-39bf9775ee83/wc-2.JPG",
+    "https://images.century21.pt/e77e17df-3a5a-4837-a9f0-eb1e477a36f4/coziha-2.JPG",
+    "https://images.century21.pt/d5501e3d-3b9b-4da4-b3c5-914f66cfe042/coziha-3.JPG",
+    "https://images.century21.pt/b172d097-ae4c-44a3-a1af-99980596d36d/coziha-4.JPG",
+    "https://images.century21.pt/b60a2add-bbd4-4d75-a929-eeaa3a94fb21/sala-varada.JPG"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Varanda",
+      "Casa de banho",
+      "Quarto",
+      "Sala de jantar",
+      "Eletricidade",
+      "Hall de entrada",
+      "Exaustor",
+      "Cozinha",
+      "Perto de uma zona comercial",
+      "Perto de uma bomba de gasolina",
+      "Perto de uma autoestrada",
+      "Perto de um infantário",
+      "Perto de uma estação de comboio",
+      "Outra divisão",
+      "Despensa",
+      "Gás canalizado",
+      "Casa de banho partilhada",
+      "Fogão",
+      "Água canalizada"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 69,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 72,
+  "ano_construcao": 1983,
+  "certificacao_energetica": "E",
+  "detail_fetched_at": "2026-12-19"
 }

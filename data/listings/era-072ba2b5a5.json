@@ -8,8 +8,8 @@
   "bedrooms": 2,
   "bathrooms": 1,
   "area_m2": 70,
-  "image": "https://mediaredir2.era.pt/i/apartamento-t2-moita-baixa-da-banheira-e-vale-da-amoreira_13_1_1600093_19461986_2_1_j3d4bxyxjMm9U6J53m0Z15e3tYFCedseoLNxlaRSSkbEB8h4ZPpqcw%3d%3d_.jpg",
-  "description": null,
+  "image": "https://mediaredir2.era.pt/i/apartamento-t2-moita-baixa-da-banheira-e-vale-da-amoreira_14_1_1600093_19461986_2_1_j3d4bxyxjMm9U6J53m0Z15e3tYFCedseoLNxlaRSSkbEB8h4ZPpqcw%3d%3d_.jpg",
+  "description": "Apartamento T2 Remodelado\ncozinha equipada com placa; forno;exaustor;máquina lavar louça e roupa.\nsotão com 29m2\nMuito bem localizado",
   "geo": {
     "lat": 38.652998,
     "lng": -9.0443431
@@ -19,16 +19,27 @@
     "url": "https://www.era.pt"
   },
   "listing_url": "https://www.era.pt/imovel/apartamento-t2-moita-baixa-da-banheira-e-vale-da-amoreira-413260092",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-18",
+  "published_at": "2026-12-19",
+  "last_seen_at": "2026-12-19",
   "images": [
-    "https://mediaredir2.era.pt/i/apartamento-t2-moita-baixa-da-banheira-e-vale-da-amoreira_13_1_1600093_19461986_2_1_j3d4bxyxjMm9U6J53m0Z15e3tYFCedseoLNxlaRSSkbEB8h4ZPpqcw%3d%3d_.jpg"
+    "https://mediaredir2.era.pt/i/apartamento-t2-moita-baixa-da-banheira-e-vale-da-amoreira_14_1_1600093_19461986_2_1_j3d4bxyxjMm9U6J53m0Z15e3tYFCedseoLNxlaRSSkbEB8h4ZPpqcw%3d%3d_.jpg"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Estado: Renovado",
+      "Área Bruta: 70"
+    ],
+    "Água": [
+      "Companhia"
+    ],
+    "Edifício": [
+      "Tipo Empreendimento: Habitação"
+    ]
+  },
+  "estado": "Renovado",
   "area_util_m2": 70,
-  "area_bruta_m2": null,
+  "area_bruta_m2": 70,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "E",
+  "detail_fetched_at": "2026-12-19"
 }
