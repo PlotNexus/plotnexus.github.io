@@ -9,7 +9,7 @@
   "bathrooms": 1,
   "area_m2": 43.16,
   "image": "https://images.century21.pt/47dff0c2-e8ce-4cc7-b937-02994055cca2/01Fachada.jpg",
-  "description": null,
+  "description": "$1f",
   "geo": {
     "lat": 39.8020000113525,
     "lng": -8.71298432435119
@@ -19,16 +19,28 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/C0448-01356",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-19",
+  "published_at": "2026-12-20",
+  "last_seen_at": "2026-12-20",
   "images": [
-    "https://images.century21.pt/47dff0c2-e8ce-4cc7-b937-02994055cca2/01Fachada.jpg"
+    "https://images.century21.pt/47dff0c2-e8ce-4cc7-b937-02994055cca2/01Fachada.jpg",
+    "https://images.century21.pt/b3ae14c4-9f49-4570-87d2-df73cc64063c/02tras.jpg",
+    "https://images.century21.pt/f45a15c5-2a4b-4633-89ca-8d545af03231/04SalaCozinha.jpg",
+    "https://images.century21.pt/474f5141-6cde-4c52-8d71-bb65cfb04fd2/05Quarto.jpg",
+    "https://images.century21.pt/2ef1431e-4521-4c75-ae73-90fafed2c589/06CasadeBanho.jpg",
+    "https://images.century21.pt/f344253e-ccb8-46bb-91da-6c640987d360/Plantaarquitectnicado1.andar-3.png",
+    "https://images.century21.pt/47af6df5-134e-4930-8f4c-734ffd6d1c14/Plantadeestacionamentosubterrneodetalhada.png",
+    "https://images.century21.pt/e6ee05d6-6e76-474c-9d5e-fcf53442d76f/PlantadoRsdoChoModerna-2.png"
   ],
-  "features": null,
+  "features": {
+    "Características": [
+      "Localização central",
+      "Elevador"
+    ]
+  },
   "estado": null,
   "area_util_m2": 43.16,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 77.82,
+  "ano_construcao": 2026,
+  "certificacao_energetica": "EXEMPT",
+  "detail_fetched_at": "2026-12-20"
 }

@@ -9,7 +9,7 @@
   "bathrooms": 1,
   "area_m2": 60,
   "image": "https://images.century21.pt/3e7ff80a-370e-455d-9db1-dda61c94dbac/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-1.jpg",
-  "description": null,
+  "description": "$25",
   "geo": {
     "lat": 38.7365959,
     "lng": -9.1288207
@@ -19,16 +19,33 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/C0364-06685",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-19",
+  "published_at": "2026-12-20",
+  "last_seen_at": "2026-12-20",
   "images": [
-    "https://images.century21.pt/3e7ff80a-370e-455d-9db1-dda61c94dbac/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-1.jpg"
+    "https://images.century21.pt/3e7ff80a-370e-455d-9db1-dda61c94dbac/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-1.jpg",
+    "https://images.century21.pt/ef011dfe-6bf9-455c-806a-fa544490c1a3/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-2.jpg",
+    "https://images.century21.pt/cc12d3ed-7628-465d-8dc7-3c3c854186c5/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-3.jpg",
+    "https://images.century21.pt/f26eac1c-a6d4-4e6b-892a-89f6c3bb1a19/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-4.jpg",
+    "https://images.century21.pt/46bf27ed-3a1a-4935-b9b8-568671ca27d9/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-6.jpg",
+    "https://images.century21.pt/cb67d8e3-1510-402e-bfae-056dbf795cdd/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-7.jpg",
+    "https://images.century21.pt/ec760428-61a3-402c-91d4-5acb715f1f3a/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-5.jpg",
+    "https://images.century21.pt/e1594b79-7391-4b78-beda-53d7c10c1b8b/asset-image-b7a92241-ba3d-4c35-8b48-feb58698ea95-8.jpg"
   ],
-  "features": null,
+  "features": {
+    "Características": [
+      "Boa localização",
+      "Rés-do-chão",
+      "Perto de comodidades",
+      "Perto de o metro",
+      "Perto de um espaço público",
+      "Perto de restaurantes",
+      "Zona tranquila"
+    ]
+  },
   "estado": null,
   "area_util_m2": 60,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 63,
+  "ano_construcao": 2026,
+  "certificacao_energetica": "EXEMPT",
+  "detail_fetched_at": "2026-12-20"
 }

@@ -9,7 +9,7 @@
   "bathrooms": 2,
   "area_m2": 120,
   "image": "https://images.century21.pt/49273810-8e3d-47ef-81d1-99c266c25d74/84469ac8-3b3d-46e4-9a06-6dd501eb6364.jpeg",
-  "description": null,
+  "description": "$1f",
   "geo": {
     "lat": 39.7411741,
     "lng": -8.7981674
@@ -19,16 +19,56 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/C0448-01354",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-19",
+  "published_at": "2026-12-20",
+  "last_seen_at": "2026-12-20",
   "images": [
-    "https://images.century21.pt/49273810-8e3d-47ef-81d1-99c266c25d74/84469ac8-3b3d-46e4-9a06-6dd501eb6364.jpeg"
+    "https://images.century21.pt/49273810-8e3d-47ef-81d1-99c266c25d74/84469ac8-3b3d-46e4-9a06-6dd501eb6364.jpeg",
+    "https://images.century21.pt/95c157ed-39e9-4fe2-a35d-0fe503c87c0a/d31dd08b-b590-4740-a009-943dc2432bcd.jpeg",
+    "https://images.century21.pt/7613f4db-d2bd-4872-85a0-9d7d322c6695/b6cf0c9c-ebf9-4ea6-b09c-e6103a88f424.jpeg",
+    "https://images.century21.pt/3088aee5-0ae5-46f3-9c28-281122085b0f/4ddc82b4-605a-4b17-b0a0-b63f3bc62836.jpeg",
+    "https://images.century21.pt/5699897e-fb26-499d-b082-0eb9678ec309/d82fb0eb-6000-4b0f-bd4a-ff58a182a6c8.jpeg",
+    "https://images.century21.pt/f2119247-e9ff-4a89-ba41-e68486fa3a44/b7081e3a-c119-4a96-a47a-5e3d7a123e23.jpeg",
+    "https://images.century21.pt/2c9f9f6f-f2a0-4467-88a7-32e02fae72e1/8a644742-affa-4916-a692-4d9707ebf10e.jpeg",
+    "https://images.century21.pt/fbd5f196-773c-4f9a-8449-3927db3cf516/b583badf-d9d7-4ced-9ab9-8ddb4de117e5.jpeg",
+    "https://images.century21.pt/8ea56ff8-830a-48e9-96e8-d142669c58e4/7c987433-ae47-4d4a-9264-f1d080994792.jpeg",
+    "https://images.century21.pt/535d5a73-673e-4ef4-8ae3-be711d2836ac/e08ed1b4-7530-40ac-a7b4-b1980b68fd28.jpeg",
+    "https://images.century21.pt/a78fdb4d-cd36-4b98-a284-578f59627938/8a2097ae-0a80-4cce-a575-14277f57686a.jpeg",
+    "https://images.century21.pt/7b2a8334-3a9c-4ad8-a48d-5fbae6a914aa/fec8d08c-7ab1-49e1-b737-9fa1c48afb72.jpeg",
+    "https://images.century21.pt/ea314c29-8772-4a42-8f63-93f4768239ca/80181a8e-62c9-4133-ac49-56f8aeae4cfd.jpeg",
+    "https://images.century21.pt/2941ce85-1f0e-48be-9ec4-cdea1628f8ea/e47a8fe4-9ace-4590-a823-282074a69942.jpeg",
+    "https://images.century21.pt/c82e9a8d-b6df-41b6-9bb6-55bd626b8539/704966c5-d3b6-4606-84e8-c8ac8f913bfa.jpeg",
+    "https://images.century21.pt/d703a814-1609-46e5-9a49-5d174cf884da/eed37da9-b46d-406a-b5fa-81ae6b53b442.jpeg",
+    "https://images.century21.pt/ba3c56e8-385b-420a-8282-a294ec086f0b/381ee11d-a698-40e7-b389-4624ec279a42.jpeg",
+    "https://images.century21.pt/f3d2a98a-a96a-4e5f-a542-51932424a81f/3b4e15f5-a45f-48dc-9703-12916b3ed0c2.jpeg",
+    "https://images.century21.pt/9e05dc8c-92a8-4864-a588-ac52b4726056/a6409e38-a2e8-40c1-bf48-bea5a9de47be.jpeg",
+    "https://images.century21.pt/5022f5b1-c1e6-4e17-b5ea-ae5937587d13/264d9144-5e19-4ae0-a252-3550cc67e665(1).jpeg"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Boa exposição solar",
+      "Boa localização",
+      "Perto de comodidades",
+      "Perto de um banco",
+      "Perto de uma paragem de autocarro",
+      "Perto de uma igreja",
+      "Perto de o centro da cidade",
+      "Perto de uma zona comercial",
+      "Perto de um quartel de bombeiros",
+      "Perto de uma bomba de gasolina",
+      "Perto de espaços verdes",
+      "Perto de uma autoestrada",
+      "Perto de uma zona histórica",
+      "Perto de uma farmácia",
+      "Perto de um espaço público",
+      "Perto de restaurantes",
+      "Perto de um complexo desportivo",
+      "Open space"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 120,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 150,
+  "ano_construcao": 1998,
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-20"
 }
