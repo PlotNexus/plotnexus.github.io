@@ -8,24 +8,41 @@
   "bedrooms": 1,
   "bathrooms": null,
   "area_m2": 55,
-  "image": "https://media.casasapo.pt/Z360x270/OAYES/S6/C953769/P200396323/Tphoto/IDff0979cd-ff54-4842-b687-98ce4967887f.jpg.webp",
-  "description": null,
+  "image": "https://media.casasapo.pt/Z1440x1080/OAYES/S6/C953769/P200396323/Tphoto/IDff0979cd-ff54-4842-b687-98ce4967887f.jpg",
+  "description": "#ref:33841974",
   "geo": null,
   "source": {
     "name": "CASA SAPO",
     "url": "https://casa.sapo.pt"
   },
   "listing_url": "https://casa.sapo.pt/alugar-apartamento-t1-loule-quarteira-7ddd5f4c-7d23-4c5c-b52d-75c71470c1c5.html",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-21",
+  "published_at": "2026-12-03",
+  "last_seen_at": "2026-12-22",
   "images": [
-    "https://media.casasapo.pt/Z360x270/OAYES/S6/C953769/P200396323/Tphoto/IDff0979cd-ff54-4842-b687-98ce4967887f.jpg.webp"
+    "https://media.casasapo.pt/Z1440x1080/OAYES/S6/C953769/P200396323/Tphoto/IDff0979cd-ff54-4842-b687-98ce4967887f.jpg",
+    "https://media.casasapo.pt/Z1440x1080/OAYES/S6/C953769/P200396323/Tphoto/ID7273e635-1bf8-448a-8671-97a09200e895.jpg",
+    "https://media.casasapo.pt/Z1440x1080/OAYES/S6/C953769/P200396323/Tphoto/IDc6c6269f-ba10-4330-ba5b-2432a7fe0769.jpg",
+    "https://media.casasapo.pt/Z1440x1080/OAYES/S6/C953769/P200396323/Tphoto/IDd50bc01e-ade6-4da6-8a61-2a1b70c8d9b9.jpg",
+    "https://media.casasapo.pt/Z1440x1080/OAYES/S6/C953769/P200396323/Tphoto/ID193f6776-3bbd-4244-afd8-4ba74607fe75.jpg"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Divisões": [
+      "Casa(s) de Banho: 1",
+      "Varandas"
+    ],
+    "Equipamentos": [
+      "Ar Condicionado",
+      "Elevador",
+      "Mobilado"
+    ],
+    "Infraestruturas": [
+      "Jardim"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 55,
-  "area_bruta_m2": null,
+  "area_bruta_m2": 60,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-22"
 }

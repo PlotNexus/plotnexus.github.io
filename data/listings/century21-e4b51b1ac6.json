@@ -9,7 +9,7 @@
   "bathrooms": 1,
   "area_m2": 40,
   "image": "https://images.century21.pt/2f6d106c-759a-4dd3-9008-61edde3045ae/IMG6098.HEIC",
-  "description": null,
+  "description": "$1f",
   "geo": {
     "lat": 38.7533136,
     "lng": -9.2314881
@@ -19,16 +19,31 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/C0516-00382",
-  "published_at": "2026-12-12",
-  "last_seen_at": "2026-12-21",
+  "published_at": "2026-12-22",
+  "last_seen_at": "2026-12-22",
   "images": [
-    "https://images.century21.pt/2f6d106c-759a-4dd3-9008-61edde3045ae/IMG6098.HEIC"
+    "https://images.century21.pt/2f6d106c-759a-4dd3-9008-61edde3045ae/IMG6098.HEIC",
+    "https://images.century21.pt/b50fc74c-c6c7-4d04-9d4b-b895bbb79735/IMG6111.HEIC",
+    "https://images.century21.pt/432047db-1eef-43eb-9de0-0d961ff02d90/IMG6097.HEIC",
+    "https://images.century21.pt/d2f1c6e1-4d88-4cea-9030-573d478aa767/IMG6113.HEIC",
+    "https://images.century21.pt/e8978227-a6e0-45fd-a982-01a3519cd8e2/IMG6107.HEIC",
+    "https://images.century21.pt/415b6a6f-d938-4661-a53a-d5ee08a5cfe2/IMG6099.HEIC",
+    "https://images.century21.pt/28ba8a04-1259-42ae-b699-ad08d28234ed/IMG6102.HEIC",
+    "https://images.century21.pt/0f737d8a-f27f-4727-8a18-fb94047fceea/IMG6101.HEIC",
+    "https://images.century21.pt/aa1dfb21-ae2a-4932-9718-81d67ad4ddd8/IMG6104.HEIC",
+    "https://images.century21.pt/b68d1fee-b2d1-48b1-8f7d-ebe5ad14facc/IMG6105.HEIC",
+    "https://images.century21.pt/e37c5cce-aee7-479e-88ec-a42f53d28172/IMG6106.HEIC"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Boa exposição solar",
+      "Boa localização"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 40,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 47,
+  "ano_construcao": 1964,
+  "certificacao_energetica": "D",
+  "detail_fetched_at": "2026-12-22"
 }

@@ -6,26 +6,48 @@
   "currency": "EUR",
   "location": "Glória e Vera Cruz, Aveiro",
   "bedrooms": 0,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 41,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZkaXcyemc3c2ExeDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6gCTeVBaQo3P-Drfq9kStmsy0Rn6_sqPzqUwNMM9-Io/image",
-  "description": null,
-  "geo": null,
+  "description": "T0 mobilado de 41 m², pronto a habitar, no rés do chão de um prédio com elevador. Inclui uma casa de banho, lavandaria e cozinha equipada com frigorífico, fogão, forno e máquina de lavar louça. Tem ainda máquina de lavar roupa, aquecimento elétrico, internet e televisão por cabo. Arrendamento por 500 € mensais, com caução de 500 €. Disponível a partir de 1 de janeiro de 2027; não são permitidos fumadores.Arrendamento exclusivo a estudantes da Universidade de Aveiro.Situado em Glória e Vera Cruz, Aveiro, fica perto da Universidade de Aveiro, de lojas, supermercados e espaços verdes. Há paragens de autocarro nas proximidades.Tipologia T0, com 41 m²Mobilado e com cozinha equipadaRés do chão e prédio com elevadorLavandaria e aquecimento elétricoInternet e televisão por cabo incluídasDisponível para estudantesAgende uma visita para conhecer o apartamento.",
+  "geo": {
+    "lat": 40.637886,
+    "lng": -8.658669
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/t0-mobilado-com-elevador-no-centro-de-aveiro-ID1jmLY",
-  "published_at": "2026-12-18",
-  "last_seen_at": "2026-12-18",
+  "published_at": "2026-12-14",
+  "last_seen_at": "2026-12-22",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZkaXcyemc3c2ExeDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6gCTeVBaQo3P-Drfq9kStmsy0Rn6_sqPzqUwNMM9-Io/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjZkaXcyemc3c2ExeDEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.6gCTeVBaQo3P-Drfq9kStmsy0Rn6_sqPzqUwNMM9-Io/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtrZTJoaHc2ZnVoay1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.Vsclc4645FAyMHf5a4ObupY6pIrqR3X4Xn_jN03_zow/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjAwODFqbXJqZXFxczItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ipFgYJKxYYHk2Ki9PnAxDbdphC7qI18peWajDITdSKo/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjVxaHJlcTNlZWF2azEtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.fKYOfkqmFzuK_OPoTqHi6iHMBDejX1ix_J8eALzNcqQ/image"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Segurança": [
+      "Vídeo-porteiro"
+    ],
+    "Equipamentos": [
+      "Elevador"
+    ],
+    "Equipamento": [
+      "Mobilado",
+      "Máquina de lavar loiça",
+      "Frigorífico",
+      "Forno"
+    ],
+    "Multimédia": [
+      "Internet"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 41,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 1987,
+  "certificacao_energetica": "D",
+  "detail_fetched_at": "2026-12-22"
 }
