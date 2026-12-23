@@ -9,7 +9,7 @@
   "bathrooms": 1,
   "area_m2": 80.64,
   "image": "https://images.century21.pt/4e6904fb-bb30-48a6-96f4-7051395e7f72/05.jpeg",
-  "description": null,
+  "description": "$22",
   "geo": {
     "lat": 37.7447488,
     "lng": -25.6827752
@@ -19,16 +19,47 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/C0276-02962",
-  "published_at": "2026-12-22",
-  "last_seen_at": "2026-12-22",
+  "published_at": "2026-12-23",
+  "last_seen_at": "2026-12-23",
   "images": [
-    "https://images.century21.pt/4e6904fb-bb30-48a6-96f4-7051395e7f72/05.jpeg"
+    "https://images.century21.pt/4e6904fb-bb30-48a6-96f4-7051395e7f72/05.jpeg",
+    "https://images.century21.pt/28cc6fda-92ab-492e-a7c1-6d6c41922dc1/01.jpeg",
+    "https://images.century21.pt/89968497-23b0-40a0-88cb-8057eaa7de44/02.jpeg",
+    "https://images.century21.pt/c11ee7eb-af62-45d2-bef9-7c8528be3b86/02a.jpeg",
+    "https://images.century21.pt/da10f7cb-4e05-481e-91bb-230c3c418472/03.jpeg",
+    "https://images.century21.pt/c6037f9a-0e17-4a47-a866-50468be75f06/06.jpeg",
+    "https://images.century21.pt/7b9cf67d-38bc-4859-8173-5b57c582530e/04.jpeg",
+    "https://images.century21.pt/2d9268d1-f469-4f74-b468-cb3f961b782b/07.jpeg",
+    "https://images.century21.pt/fc02338d-654f-42de-9533-ac93c8cb7a8c/07b.jpeg",
+    "https://images.century21.pt/60ba333f-1ea8-4d8b-aaab-3b9b2e4cc863/07a.jpeg",
+    "https://images.century21.pt/a27c8fb5-9fbe-4e12-b340-b7d7ab835c7b/09.jpeg",
+    "https://images.century21.pt/fbc007ab-77a3-445b-8ec3-2443297411f0/08.jpeg",
+    "https://images.century21.pt/8cadeee4-0a2c-430e-aad3-13f34673c80d/10.jpeg",
+    "https://images.century21.pt/036baa49-a4b0-4c5b-9211-195b9fb174f3/11.jpeg",
+    "https://images.century21.pt/44842f52-178b-4c2c-8b5f-71b251c5092c/12.jpeg",
+    "https://images.century21.pt/ac80fa1d-4797-4554-9057-b3feb7589418/13.jpeg"
   ],
-  "features": null,
-  "estado": null,
-  "area_util_m2": 80.64,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "features": {
+    "Características": [
+      "Boa exposição solar",
+      "Boa localização",
+      "Rés-do-chão",
+      "Casa de banho",
+      "Corredor",
+      "Cozinha",
+      "Despensa",
+      "Hall de entrada",
+      "Lavandaria",
+      "Marquise",
+      "Quarto",
+      "Sala de estar",
+      "Sala de jantar"
+    ]
+  },
+  "estado": "Usado",
+  "area_util_m2": 80,
+  "area_bruta_m2": 81,
+  "ano_construcao": 2005,
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-23"
 }
