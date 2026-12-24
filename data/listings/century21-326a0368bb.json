@@ -9,7 +9,7 @@
   "bathrooms": 2,
   "area_m2": 110,
   "image": "https://images.century21.pt/b66d816b-93a1-430c-9f5a-a6bb983513ec/prdio.jpeg",
-  "description": null,
+  "description": "$1f",
   "geo": {
     "lat": 39.7418361,
     "lng": -8.9239789
@@ -19,16 +19,58 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/1746-03030",
-  "published_at": "2026-12-23",
-  "last_seen_at": "2026-12-23",
+  "published_at": "2026-12-24",
+  "last_seen_at": "2026-12-24",
   "images": [
-    "https://images.century21.pt/b66d816b-93a1-430c-9f5a-a6bb983513ec/prdio.jpeg"
+    "https://images.century21.pt/b66d816b-93a1-430c-9f5a-a6bb983513ec/prdio.jpeg",
+    "https://images.century21.pt/0f3fd5be-e04a-4b3e-afd6-02beadcc6058/quartofilha-Cpia.jpeg",
+    "https://images.century21.pt/d515a511-b0d7-449f-8c83-ba5234ed8e80/quartocasal-Cpia.jpeg",
+    "https://images.century21.pt/a497c645-348e-4083-bb41-01f34f299342/quartohospedes-Cpia.jpeg",
+    "https://images.century21.pt/5334b087-58ce-4181-806d-e12e1d3b36f5/sala2-Cpia.jpeg",
+    "https://images.century21.pt/2452152b-cc50-4831-a5d0-8100d3b1a3a2/mesacozinha.jpeg",
+    "https://images.century21.pt/453e3a86-e859-46d8-9290-1d6462bca887/sala-Cpia.jpeg",
+    "https://images.century21.pt/629a89fb-bc74-4883-808e-8e6a8801f478/casadebanho-Cpia.jpeg",
+    "https://images.century21.pt/f11b37df-4f7d-4d74-9cfa-9058be7a6b92/chuveiro.jpeg",
+    "https://images.century21.pt/6527e77a-d7de-4204-a646-00565b9c7b51/corredor.jpeg",
+    "https://images.century21.pt/e8c90839-e1f0-4bed-9e52-e5d804e936a0/varandafechada.jpeg",
+    "https://images.century21.pt/05b1a7b2-5ae3-42ab-940d-4c208e6faa41/fornoechurrasqueira.jpeg",
+    "https://images.century21.pt/0b244a12-a30c-444c-adc2-8a1fdfc7da8e/mveiscozinha.jpeg",
+    "https://images.century21.pt/7a3fff22-0f40-4ffd-a547-bc84da969041/garagem.jpeg",
+    "https://images.century21.pt/9b592e0f-e6f2-4477-a20a-eb3390e8d96f/despensa.jpeg"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Acesso por estrada",
+      "Boa exposição solar",
+      "Boa localização",
+      "Zona tranquila",
+      "Paredes pintadas",
+      "Casa de banho",
+      "Casa de banho privativa",
+      "Casa de banho de suite",
+      "Churrasqueira",
+      "Corredor",
+      "Hall de quartos",
+      "Cozinha",
+      "Despensa",
+      "Garagem",
+      "Marquise",
+      "Quarto",
+      "Quarto em suite",
+      "Sala de estar",
+      "Varandas",
+      "Aquecedor",
+      "Esquentador",
+      "Forno",
+      "Piso flutuante",
+      "Sem cadeia de venda",
+      "Open space"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 110,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
+  "area_bruta_m2": 150,
+  "ano_construcao": 1999,
   "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "detail_fetched_at": "2026-12-24"
 }

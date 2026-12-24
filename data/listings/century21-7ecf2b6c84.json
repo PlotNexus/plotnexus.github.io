@@ -9,7 +9,7 @@
   "bathrooms": 1,
   "area_m2": 37,
   "image": "https://images.century21.pt/27911257-91ec-4ec8-bde6-b2c7f1626abe/6.1AI.png",
-  "description": null,
+  "description": "$20",
   "geo": {
     "lat": 38.8729928,
     "lng": -9.0555099
@@ -19,16 +19,37 @@
     "url": "https://century21.pt"
   },
   "listing_url": "https://www.century21.pt/ref/C0364-06700",
-  "published_at": "2026-12-23",
-  "last_seen_at": "2026-12-23",
+  "published_at": "2026-12-24",
+  "last_seen_at": "2026-12-24",
   "images": [
-    "https://images.century21.pt/27911257-91ec-4ec8-bde6-b2c7f1626abe/6.1AI.png"
+    "https://images.century21.pt/27911257-91ec-4ec8-bde6-b2c7f1626abe/6.1AI.png",
+    "https://images.century21.pt/11652d71-7892-4245-a23d-d8ebedebdfab/4AI.png",
+    "https://images.century21.pt/2d297ed6-d4d2-4e2b-9bd3-fb0686a11893/5AI.png",
+    "https://images.century21.pt/73f194fc-f3bc-43ae-a2a1-326d461825b6/10AI.png",
+    "https://images.century21.pt/0dae88f2-36b7-4aa4-a1b7-dbf8729d1e86/11AI.png",
+    "https://images.century21.pt/c1e54dc9-2fd5-47ae-9a30-a39bbca49fe0/8AI.png",
+    "https://images.century21.pt/44c001e2-96ed-4909-9cb7-c74e956baefc/1AI.png",
+    "https://images.century21.pt/9dc13713-2d8b-45f4-9848-7c6a0e0ef7e8/3AI.png",
+    "https://images.century21.pt/0b11f14b-41da-4206-a12c-f604ac2abfda/2AI.png"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Características": [
+      "Boa localização",
+      "Zona tranquila",
+      "Localização central",
+      "Rés-do-chão",
+      "Hall de quartos",
+      "Cozinha",
+      "Quarto",
+      "Perto de uma autoestrada",
+      "Perto de espaços verdes",
+      "Perto de uma estação de comboio"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 37,
-  "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "area_bruta_m2": 41,
+  "ano_construcao": 1975,
+  "certificacao_energetica": "C",
+  "detail_fetched_at": "2026-12-24"
 }
