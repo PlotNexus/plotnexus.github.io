@@ -9,23 +9,45 @@
   "bathrooms": null,
   "area_m2": 60,
   "image": "https://media.casasapo.pt/Z360x270/OAYES/S5/C3871/P29805890/Tphoto/ID42cdc601-0000-0500-0000-000018fa43f9.JPG.webp",
-  "description": null,
+  "description": "Apartamento T1 novo, cozinha totalmente equipada, arrumos, roupeiros embutidos, terraço individual, acabamentos de qualidade superior, excelente isolamento térmico e acústico. Localizado no centro histórico de Viana do Castelo, perto de todos os serviços, pastelarias, bancos, lojas comerciais, shopping, supermercados, teatro, rio e praias. Venha visitar!!!",
   "geo": null,
   "source": {
     "name": "CASA SAPO",
     "url": "https://casa.sapo.pt"
   },
   "listing_url": "https://casa.sapo.pt/alugar-apartamento-t1-viana-do-castelo-santa-maria-maior-e-monserrate-e-meadela-monserrate-aba27b94-2e87-11f1-b868-060000000058.html",
-  "published_at": "2026-12-21",
-  "last_seen_at": "2026-12-22",
+  "published_at": "2026-12-26",
+  "last_seen_at": "2026-12-26",
   "images": [
     "https://media.casasapo.pt/Z360x270/OAYES/S5/C3871/P29805890/Tphoto/ID42cdc601-0000-0500-0000-000018fa43f9.JPG.webp"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Divisões": [
+      "Casa(s) de Banho: 2",
+      "Sala(s): 1",
+      "Total quarto(s): 1"
+    ],
+    "Zona Envolvente": [
+      "Centro da Cidade",
+      "Escola",
+      "Espaços Verdes",
+      "Farmácia",
+      "Hipermercado",
+      "Polícia",
+      "Transportes Públicos"
+    ],
+    "Extras": [
+      "Conservação: Excelente"
+    ],
+    "Áreas": [
+      "Área Bruta: 90.00",
+      "Área Útil: 60.00"
+    ]
+  },
+  "estado": "Novo",
   "area_util_m2": 60,
-  "area_bruta_m2": null,
+  "area_bruta_m2": 90,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "A",
+  "detail_fetched_at": "2026-12-26"
 }
