@@ -6,26 +6,38 @@
   "currency": "EUR",
   "location": "Fronteira, Portalegre",
   "bedrooms": 0,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 40,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR2eHQ5NWc2enp4MTItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZylNMYH9_mHfUbCYMbyhZDGCV7efNxTu2vI_V59Z-kI/image",
-  "description": null,
-  "geo": null,
+  "description": "Casa em Fronteira com quarto, cozinha e sala com chamine alentejana, casa da banho",
+  "geo": {
+    "lat": 39.056004,
+    "lng": -7.649879
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/casa-em-fronteira-ID1jqKD",
-  "published_at": "2026-12-29",
-  "last_seen_at": "2026-12-29",
+  "published_at": "2026-12-28",
+  "last_seen_at": "2026-12-30",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR2eHQ5NWc2enp4MTItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZylNMYH9_mHfUbCYMbyhZDGCV7efNxTu2vI_V59Z-kI/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InR2eHQ5NWc2enp4MTItQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ZylNMYH9_mHfUbCYMbyhZDGCV7efNxTu2vI_V59Z-kI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhvYjVxbnpqNnU3Ni1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.znDODI2Qg9JDoasIwN-0YUVq7r55FJ66R6rz5dn35Dw/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im5idW84am5oMXF2aDMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.5H7cViu3qCxVPJjXlhWUOKLbB5zoCGZN1ewsnkGuY9s/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRmandmM2I1aDhncDMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.7Hrcf8RLz9YZkKMC3w4yNwq42ANr23bas4FhgtOgDaI/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InljbjJ2MzEzczZxaDMtQVBUIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.WVFgdSh_xyQ4K_tJAJacLHhiT1YaRxGKMStoB4YQPRs/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtpZXZ5Z28wcjZwby1BUFQiLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.xtjfjUnwA9UZBE3Xg-wqahHPlfKJYH2udXAAFB6XI-E/image"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Janelas": [
+      "Caixilharia de alumínio"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 40,
   "area_bruta_m2": null,
-  "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "ano_construcao": 1950,
+  "certificacao_energetica": "Isento",
+  "detail_fetched_at": "2026-12-30"
 }
