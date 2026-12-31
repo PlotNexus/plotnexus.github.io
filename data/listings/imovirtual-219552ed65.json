@@ -6,26 +6,34 @@
   "currency": "EUR",
   "location": "Encosta do Sol, Amadora, Lisboa",
   "bedrooms": 3,
-  "bathrooms": null,
+  "bathrooms": 2,
   "area_m2": 106,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImowNDMxOGs2NmxkYTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8bN-77PbiXLkS0dtb4sUxXYbXIdylOc5mAabim3D1JQ/image",
-  "description": null,
-  "geo": null,
+  "description": "Apartamento T3 - 4 assoalhadas localizado junto ao Centro Comercial 'Colina do Sol'\n\nApartamento actualmente com contrato de arrendamento a terminar. \n\nO simpático bairro de Alfornelos pertente à freguesia da Encosta do Sol situa-se no limite do concelho da Amadora, fazendo fronteira com o município de Lisboa (Benfica). É servido pela estação de metro de Alfornelos (Linha Azul) e beneficiou da proximidade com a CRIL (Circular Regional Interior de Lisboa), o que facilita o acesso à Grande Lisboa, ao Norte (A1) e Sul (Ponte Vasco da Gama'\n\nConhecido por ter uma população predominantemente jovem. Com presença de zonas verdes e equipamentos desportivos recentemente intervencionados, como a zona desportiva da Encosta do Sol (campos de Padel e pista de skate).\n\nO bairro conta dois hipermercados 'Pingo Doce' e 'Continente' com o Centro Social Paroquial de Alfornelos, que desempenha um papel importante na comunidade devido ao apoio à 'infância' e 'terceira idade'. \n\nCategoria Energética: D",
+  "geo": {
+    "lat": 38.76426,
+    "lng": -9.20681
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/t3-junto-ao-centro-comercial-colina-do-sol-ID1jjcg",
-  "published_at": "2026-12-29",
-  "last_seen_at": "2026-12-29",
+  "published_at": "2026-12-02",
+  "last_seen_at": "2026-12-31",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImowNDMxOGs2NmxkYTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8bN-77PbiXLkS0dtb4sUxXYbXIdylOc5mAabim3D1JQ/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImowNDMxOGs2NmxkYTMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8bN-77PbiXLkS0dtb4sUxXYbXIdylOc5mAabim3D1JQ/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InVpdjB6eDNhdjI1cjMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.UhksKr6ux50mddZCMEvzrYUnOa0qtnPdq_BsBNBAYhY/image"
   ],
-  "features": null,
-  "estado": null,
+  "features": {
+    "Equipamentos": [
+      "Elevador"
+    ]
+  },
+  "estado": "Usado",
   "area_util_m2": 106,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "D",
+  "detail_fetched_at": "2026-12-31"
 }
