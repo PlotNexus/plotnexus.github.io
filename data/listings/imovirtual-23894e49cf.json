@@ -6,26 +6,36 @@
   "currency": "EUR",
   "location": "Viseu",
   "bedrooms": 2,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 95,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndhNTlzNDhqMzEzaTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.eq5ZZcmSKD-2sDcyGNqdgX7s2Fg9SYbbAgtNghqRI4E/image",
-  "description": null,
-  "geo": null,
+  "description": "Apartamento T2 no Centro da Cidade de Viseu.\n\nCozinha com móveis em castanho, equipada com placa, forno, frigorífico, cilindro e máquina de lavar roupa.\n\nTem despensa, 2 quartos, um deles com roupeiro embutido.\n\nSala com boas áreas. \n\nDispõe de 2 varandas.\n\nWC completo com banheira.\n\nJanelas novas com vidros duplos e portas interiores e exteriores novas.\n\nTodos os compartimentos dispõem de ar condicionado.\n\nApartamento disponível a partir de Março de 2027.",
+  "geo": {
+    "lat": 40.65659,
+    "lng": -7.91247
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/apartamento-t2-para-arrendamento-ID1jry2",
-  "published_at": "2027-01-01",
-  "last_seen_at": "2027-01-01",
+  "published_at": "2026-12-31",
+  "last_seen_at": "2027-01-02",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndhNTlzNDhqMzEzaTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.eq5ZZcmSKD-2sDcyGNqdgX7s2Fg9SYbbAgtNghqRI4E/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndhNTlzNDhqMzEzaTItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.eq5ZZcmSKD-2sDcyGNqdgX7s2Fg9SYbbAgtNghqRI4E/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjhnOHA4Ynl1cXFqZjItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.8hwrvxj7hFyunqWfsgYBMTfBmwgUG617CmbSJK0w1RM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImFxZjJrcjFlcXl5cjEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.KKrAP89XLO_7o_WofPthu5dXQo2Ur5GfF0W2p6BSajA/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Im4zaGZvNGF4bGJ6ZDMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.wc_Tdo9gkmx4dmPQKNHCoOQXpoDv9GF-XMjVoZKD0TE/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImNwMXduNmR0NjQ3aDEtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.psFRKNHF6Ivu73H6lroWWluSQ4Yqj2Buwt8jOicTgyM/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Img0Ync5NjB5N2plcy1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.RGfJ6g2VG3j7CtlAqATDGsJ8m6xo2lfyL-9qodIAeLU/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IndrenR6cjg5bDF5eS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.feEOQXKjXCnxQPGKTZbDBvK8mknIBrU0uwWIsMaUPWk/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImlkaG1xcXhlcXljYzMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.ANkqbNWkU-K_tkqoXueuVRSYgDuJJLa7SbCaEaaPqEU/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 95,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "F",
+  "detail_fetched_at": "2027-01-02"
 }

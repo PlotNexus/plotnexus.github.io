@@ -6,26 +6,32 @@
   "currency": "EUR",
   "location": "Vila Real",
   "bedrooms": 1,
-  "bathrooms": null,
+  "bathrooms": 1,
   "area_m2": 55,
   "image": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtveXI5dXFsdWg5djItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.jZLpPeEthRGdFIG5JEetpDJQq6kA8z2Jc8GMRcex7Bc/image",
-  "description": null,
-  "geo": null,
+  "description": "Apartamento mobilado com lugar de garagem a 2 min do Hospital de Vila Real",
+  "geo": {
+    "lat": 41.29995,
+    "lng": -7.74117
+  },
   "source": {
     "name": "Imovirtual",
     "url": "https://www.imovirtual.com"
   },
   "listing_url": "https://www.imovirtual.com/pt/anuncio/arrendo-t1-junto-ao-hospital-de-vila-real-ID1jrxT",
-  "published_at": "2027-01-01",
-  "last_seen_at": "2027-01-01",
+  "published_at": "2026-12-31",
+  "last_seen_at": "2027-01-02",
   "images": [
-    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtveXI5dXFsdWg5djItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.jZLpPeEthRGdFIG5JEetpDJQq6kA8z2Jc8GMRcex7Bc/image"
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtveXI5dXFsdWg5djItRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.jZLpPeEthRGdFIG5JEetpDJQq6kA8z2Jc8GMRcex7Bc/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ino0azdjZjE0aTloOS1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.S9gGRpv9-6PLqGj2AbJtgaWnmuB2ALc6JXTu8JA_UYY/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InpqcnZsb3ZobHEzbi1FQ09TWVNURU0iLCJ3IjpbeyJmbiI6IjY5bmxwYTdlY3FtNzEtQVBUIiwicyI6IjE2IiwiYSI6IjAiLCJwIjoiMTAsLTEwIn1dfQ.HmJtZVduNw7Iu7Gqz2FAdYu12JcuaTxhWutLbEPjYdg/image",
+    "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6InJxMjM1MGtxczB2czMtRUNPU1lTVEVNIiwidyI6W3siZm4iOiI2OW5scGE3ZWNxbTcxLUFQVCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.x7ihhLRwqsld8-KeEBTFHk6On_S145a72H1-_-G1B3U/image"
   ],
-  "features": null,
+  "features": {},
   "estado": null,
   "area_util_m2": 55,
   "area_bruta_m2": null,
   "ano_construcao": null,
-  "certificacao_energetica": null,
-  "detail_fetched_at": null
+  "certificacao_energetica": "B",
+  "detail_fetched_at": "2027-01-02"
 }
